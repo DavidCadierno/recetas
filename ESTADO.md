@@ -98,6 +98,8 @@ web_recetas/
   - Los 3 commits se volvieron a firmar con ese email y se subieron con `git push --force-with-lease`.
   - En GitHub están activados «Keep my email addresses private» y «Block command line pushes that expose my email».
   - **Para actualizar la web:** hacer commit y `git push`. En uno o dos minutos GitHub Pages publica la versión nueva.
+  - `js/datos.js` pide los JSON con `cache: 'no-cache'`: así, al recargar, el navegador siempre comprueba si hay recetas nuevas
+    (GitHub Pages deja guardar los archivos 10 minutos y antes los cambios tardaban en verse).
 
 ## Pendiente
 1. **Ojo con el email antiguo:** el commit viejo `d854960` (con el Hotmail) ya no está en la rama, pero GitHub aún lo enseña si alguien escribe su código exacto.
