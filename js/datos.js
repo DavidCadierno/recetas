@@ -3,8 +3,11 @@
 
 // Lee un archivo JSON y devuelve su contenido ya convertido a objetos de JavaScript.
 async function leerJSON(ruta) {
-  // fetch pide el archivo al servidor y espera la respuesta
-  const respuesta = await fetch(ruta);
+  // fetch pide el archivo al servidor y espera la respuesta.
+  // cache: 'no-cache' obliga al navegador a preguntar siempre al servidor si hay una versión nueva.
+  // Sin esto, GitHub Pages deja que el navegador use la copia guardada hasta 10 minutos
+  // y no se verían las recetas nuevas al recargar.
+  const respuesta = await fetch(ruta, { cache: 'no-cache' });
 
   // Si el archivo no existe o hay un fallo (por ejemplo, error 404), avisamos claramente
   if (!respuesta.ok) {
