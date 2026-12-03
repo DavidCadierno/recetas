@@ -6,6 +6,12 @@
   <!-- Hace que la página se vea bien en el móvil -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Recetario familiar</title>
+  <!-- Tipografía Archivo (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <!-- Hoja de estilos: todo el diseño vive en este archivo -->
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header>
@@ -33,11 +39,23 @@
       <div id="lista-recetas"></div>
     </section>
 
-    <!-- Pestaña Despensa: oculta con "hidden" hasta que se pulse su botón -->
-    <section id="pestana-despensa" hidden>
-      <p>Próximamente.</p>
-    </section>
+    <!-- Pestaña Despensa: oculta con "hidden" hasta que se pulse su botón.
+         despensa.js la rellena con los modos Nevera y Compra. -->
+    <section id="pestana-despensa" hidden></section>
   </main>
+
+  <!-- Aviso de "ya lo tienes en la lista". <dialog> es una ventana emergente nativa de HTML.
+       compra.js rellena los textos y la abre cuando hace falta. -->
+  <dialog id="aviso-compra">
+    <form method="dialog">
+      <p class="aviso-titulo"></p>
+      <p class="aviso-texto"></p>
+      <div class="aviso-botones">
+        <button value="sumar" class="principal"></button>
+        <button value="dejar">Dejarlo así</button>
+      </div>
+    </form>
+  </dialog>
 
   <!-- El único script que carga la página. type="module" permite usar
        import/export para que app.js pueda traer código de otros archivos. -->

@@ -1,0 +1,12 @@
+# Archivos que git debe ignorar (no se suben a GitHub)
+
+# Configuración personal del editor VS Code
+.vscode/
+
+# Archivos basura que crea Windows o macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración local de Claude Code
+.claude/

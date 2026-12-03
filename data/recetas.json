@@ -5,7 +5,18 @@
   { "id": "patatas-air-fryer", "nombre": "Patatas (air fryer)", "categoria": "picoteo", "etiquetas": ["air fryer"], "estado": "pendiente" },
   { "id": "revuelto-setas", "nombre": "Revuelto de setas", "categoria": "picoteo", "estado": "pendiente" },
   { "id": "salmorejo", "nombre": "Salmorejo", "categoria": "picoteo", "estado": "pendiente" },
-  { "id": "tortilla-patatas", "nombre": "Tortilla de patatas", "categoria": "picoteo", "estado": "pendiente" },
+  {
+    "id": "tortilla-patatas", "nombre": "Tortilla de patatas", "categoria": "picoteo",
+    "estado": "completa", "tiempo": 40, "raciones": 4,
+    "notas": "RECETA DE PRUEBA para la calculadora de raciones. Se sustituirá por la real.",
+    "ingredientes": [
+      { "ingrediente": "huevos", "cantidad": 6, "unidad": "ud" },
+      { "ingrediente": "patata", "cantidad": 0.75, "unidad": "kg" },
+      { "ingrediente": "cebolla", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "aceite-oliva", "cantidad": 0.2, "unidad": "l" }
+    ],
+    "pasos": ["Pelar y cortar las patatas y la cebolla.", "Pocharlas en el aceite.", "Batir los huevos, mezclar y cuajar."]
+  },
 
   { "id": "crema-calabacin", "nombre": "Crema de calabacín", "categoria": "cuchara", "estado": "pendiente" },
   { "id": "crema-calabaza", "nombre": "Crema de calabaza", "categoria": "cuchara", "estado": "pendiente" },

@@ -1,0 +1,864 @@
+/* estilos.css: todo el diseño de la web.
+   Estilo NEOBRUTALISTA: fondo crema, bordes negros gruesos, sombras negras
+   "duras" (desplazadas y sin difuminar), letra grande y gruesa y colores vivos.
+
+   Truco: los colores, el grosor del borde y la sombra están en variables (abajo).
+   Cambiándolas aquí, cambia toda la web de golpe. */
+
+:root {
+  /* Colores */
+  --fondo: #fff4dc;        /* crema */
+  --blanco: #ffffff;       /* relleno de tarjetas y cajas */
+  --tinta: #111111;        /* negro: texto, bordes y sombras */
+  --texto-suave: #5b544b;  /* gris cálido para textos secundarios */
+  --amarillo: #ffd23f;     /* receta abierta, "Pendiente", texto de chip activo */
+  --verde: #7ee08a;        /* "Completa", "lo tengo" */
+  --coral: #ff6b4a;        /* contadores y botón principal */
+  --hover: #ffdcd0;        /* coral suave: tarjeta bajo el ratón */
+
+  /* Piezas del estilo (se repiten en toda la web) */
+  --borde: 3px solid var(--tinta);
+  --borde-fino: 2px solid var(--tinta);
+  --sombra: 4px 4px 0 var(--tinta);        /* 4px a la derecha, 4px abajo, 0 de difuminado */
+  --sombra-grande: 6px 6px 0 var(--tinta);
+  --radio: 8px;
+}
+
+/* ---------- Base ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Archivo", system-ui, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+header,
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+main {
+  padding-bottom: 64px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Efecto "botón físico" para todo lo que se pulsa:
+   al pasar el ratón se levanta (sombra más grande),
+   al hacer clic se hunde (la sombra desaparece). */
+nav button,
+.filtro,
+.modos button,
+.ficha,
+.sugerencia,
+.anadir,
+.vaciar,
+.boton-cocina,
+.aviso-botones button {
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+nav button:hover,
+.filtro:hover,
+.modos button:hover,
+.ficha:hover,
+.sugerencia:hover,
+.anadir:hover,
+.vaciar:hover,
+.boton-cocina,
+.aviso-botones button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--sombra-grande);
+}
+
+nav button:active,
+.filtro:active,
+.modos button:active,
+.ficha:active,
+.sugerencia:active,
+.anadir:active,
+.vaciar:active,
+.boton-cocina,
+.aviso-botones button:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+/* Contorno visible al moverse con el teclado (accesibilidad) */
+:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 3px;
+}
+
+/* ---------- Cabecera y pestañas ---------- */
+
+header {
+  padding-top: 40px;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: clamp(2.8rem, 12vw, 4.4rem);
+  font-weight: 800;
+  font-stretch: 125%; /* letra muy ancha y pesada */
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+nav button {
+  padding: 12px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-weight: 800;
+  font-stretch: 112%;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Pestaña activa: negra con letras amarillas (como el chip "Todas") */
+nav button.activo {
+  background: var(--tinta);
+  color: var(--amarillo);
+}
+
+/* ---------- Buscador ---------- */
+
+label[for="buscador"] {
+  display: block;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+#buscador {
+  width: 100%;
+  padding: 16px 16px 16px 52px; /* hueco a la izquierda para la lupa */
+  border: var(--borde);
+  border-radius: var(--radio);
+  /* La lupa es un pequeño dibujo SVG metido directamente en el CSS */
+  background: var(--blanco)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.5' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E")
+    no-repeat 16px center / 24px;
+  box-shadow: var(--sombra);
+  color: var(--tinta);
+  font: inherit;
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+}
+
+#buscador::placeholder {
+  color: var(--texto-suave);
+}
+
+#buscador:focus {
+  outline: none;
+  background-color: #fffbea; /* se aclara un poco al escribir */
+  box-shadow: var(--sombra-grande);
+}
+
+/* ---------- Filtros (chips de categoría) ---------- */
+
+#filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.filtro {
+  padding: 8px 14px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Chip activo: negro con texto amarillo */
+.filtro.activo {
+  background: var(--tinta);
+  color: var(--amarillo);
+  font-weight: 800;
+}
+
+/* ---------- Secciones de recetas ---------- */
+
+.seccion {
+  margin-bottom: 44px;
+}
+
+.seccion h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 16px;
+  font-size: 1.7rem;
+  font-weight: 800;
+  font-stretch: 120%;
+  line-height: 1.15;
+}
+
+/* Número de platos de la sección: etiqueta coral */
+.contador {
+  margin-left: auto;
+  padding: 2px 12px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--coral);
+  box-shadow: 3px 3px 0 var(--tinta);
+  font-size: 1rem;
+  font-weight: 700;
+  font-stretch: 100%;
+}
+
+.subgrupo h3,
+.grupo h3,
+.lista-compra h3 {
+  margin: 24px 0 10px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ---------- Desplegable de cada receta (tarjeta) ---------- */
+
+.receta {
+  background: var(--blanco);
+  border: var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  margin-bottom: 14px;
+  overflow: hidden; /* para que la cabecera amarilla respete las esquinas */
+}
+
+.receta summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 18px;
+  cursor: pointer;
+  list-style: none; /* quita el triángulo por defecto */
+  font-size: 1.15rem;
+}
+
+/* Al pasar el ratón por encima de una receta cerrada, toda la tarjeta
+   se pinta de coral suave, bien distinto del crema del fondo. */
+.receta:not([open]):hover {
+  background: var(--hover);
+}
+
+.receta summary::-webkit-details-marker {
+  display: none; /* lo mismo para Safari */
+}
+
+/* Flecha propia (una "V" hecha con dos bordes) que gira al abrir */
+.receta summary::after {
+  content: "";
+  margin-left: auto;
+  width: 10px;
+  height: 10px;
+  border-right: 3px solid var(--tinta);
+  border-bottom: 3px solid var(--tinta);
+  transform: rotate(45deg) translateY(-3px);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+/* Receta abierta: sombra más grande y cabecera amarilla con raya negra debajo */
+.receta[open] {
+  box-shadow: var(--sombra-grande);
+}
+
+.receta[open] summary {
+  background: var(--amarillo);
+  border-bottom: var(--borde);
+}
+
+.receta[open] summary::after {
+  transform: rotate(-135deg) translateY(-3px);
+}
+
+.nombre {
+  font-weight: 700;
+}
+
+/* Etiqueta "Pendiente": amarilla con borde negro */
+.etiqueta {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border: var(--borde-fino);
+  border-radius: 6px;
+  background: var(--amarillo);
+}
+
+.contenido {
+  padding: 4px 18px 20px;
+}
+
+.contenido h4 {
+  margin: 18px 0 6px;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.contenido ol {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.contenido ol li {
+  margin-bottom: 6px;
+}
+
+.pista {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.ingredientes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ingredientes li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+}
+
+/* Casilla para mandar un ingrediente a la compra */
+.check-compra {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border: var(--borde-fino);
+  border-radius: 5px;
+  background: var(--blanco);
+  box-shadow: 2px 2px 0 var(--tinta);
+}
+
+.check-compra.marcado {
+  background: var(--coral);
+}
+
+.check-compra.marcado::after {
+  content: "✓";
+  color: var(--tinta);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+/* Línea "40 min · 4 raciones": etiqueta con borde */
+.datos {
+  display: inline-block;
+  margin: 14px 0 0;
+  padding: 2px 10px;
+  border: var(--borde-fino);
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nota {
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+.aviso {
+  font-weight: 600;
+}
+
+/* Calculadora de raciones: reutiliza la caja amarilla .selector de la Despensa.
+   inline-flex hace que la caja mida lo que su contenido, no todo el ancho. */
+.selector.raciones {
+  display: inline-flex;
+  margin: 14px 0 0 8px;
+  vertical-align: middle;
+}
+
+/* Si no hay línea de tiempo delante, no hace falta el hueco de la izquierda */
+.contenido > .selector.raciones:first-child {
+  margin-left: 0;
+}
+
+/* Que la etiqueta "40 min" y la caja de raciones queden centradas en la misma línea */
+.datos {
+  vertical-align: middle;
+}
+
+.selector.raciones span {
+  min-width: 110px;
+}
+
+/* La cantidad que cambia al tocar − / + va en negrita para que se note */
+.cantidad {
+  font-weight: 800;
+}
+
+/* ---------- Modo cocina y pasos (cocina.js) ---------- */
+
+.cocina {
+  margin-top: 18px;
+}
+
+/* Botón "Modo cocina": blanco; activo, negro con letras amarillas (como las pestañas) */
+.boton-cocina {
+  padding: 10px 16px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-weight: 800;
+}
+
+.boton-cocina.activo {
+  background: var(--tinta);
+  color: var(--amarillo);
+}
+
+.aviso-cocina {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.aviso-cocina:empty {
+  display: none; /* sin mensaje, no ocupa sitio */
+}
+
+/* Cada paso es un botón, pero tiene que parecer texto normal */
+.paso {
+  display: block;
+  width: 100%;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* Paso terminado: tachado grueso y apagado, con el verde de "hecho" detrás */
+.paso.hecho {
+  opacity: 0.55;
+  text-decoration: line-through;
+  text-decoration-thickness: 3px;
+  text-decoration-color: var(--tinta);
+}
+
+.pasos li:has(.paso.hecho)::marker {
+  color: var(--texto-suave);
+}
+
+/* Receta en modo cocina: pasos en letra grande y separados, fáciles de tocar con las manos manchadas */
+.receta.cocinando .pasos li {
+  margin-bottom: 12px;
+  font-size: 1.35rem;
+}
+
+.receta.cocinando .paso {
+  padding: 10px 12px;
+  border: var(--borde-fino);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: 3px 3px 0 var(--tinta);
+  font-weight: 600;
+}
+
+.receta.cocinando .paso.hecho {
+  background: var(--verde);
+}
+
+/* Enlaces (p. ej. al vídeo de la receta): negros con subrayado coral grueso */
+a {
+  color: var(--tinta);
+  font-weight: 700;
+  text-decoration-color: var(--coral);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Despensa: modos Nevera / Compra ---------- */
+
+.modos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.modos button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.modos svg,
+.anadir svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.modos button.activo {
+  background: var(--tinta);
+  color: var(--amarillo);
+}
+
+.numero:not(:empty) {
+  min-width: 24px;
+  padding: 0 6px;
+  border: var(--borde-fino);
+  border-radius: 6px;
+  background: var(--coral);
+  color: var(--tinta);
+  font-size: 0.85rem;
+}
+
+.ayuda {
+  margin: 0 0 8px;
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+/* Fichas del modo Nevera */
+.fichas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ficha {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-weight: 600;
+}
+
+/* Ingrediente que tengo: verde */
+.ficha.tengo {
+  background: var(--verde);
+}
+
+.check {
+  font-weight: 800;
+}
+
+/* Títulos grandes de la Despensa ("Puedes cocinar", "Tu lista de la compra") */
+.titulo-bloque {
+  margin: 40px 0 14px;
+  font-size: 1.7rem;
+  font-weight: 800;
+  font-stretch: 120%;
+}
+
+/* Sugerencias de recetas: tarjetas como las de las recetas */
+.sugerencia {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 14px 18px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  text-align: left;
+}
+
+/* Las sugerencias de la Despensa hacen lo mismo que las recetas */
+.sugerencia:hover {
+  background: var(--hover);
+}
+
+.sugerencia-nombre {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* "2/7": etiqueta amarilla; si las tienes todas, verde */
+.sugerencia-cuenta {
+  align-self: start;
+  padding: 0 10px;
+  border: var(--borde-fino);
+  border-radius: 6px;
+  background: var(--amarillo);
+  font-weight: 800;
+}
+
+.sugerencia-cuenta.completa {
+  background: var(--verde);
+}
+
+.sugerencia-falta {
+  grid-column: 1 / -1;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+/* Filas del modo Compra */
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: var(--borde-fino);
+}
+
+.fila-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.fila small,
+.producto small {
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+.fila.en-lista .fila-texto > span {
+  font-weight: 800;
+}
+
+.anadir {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 40px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: 3px 3px 0 var(--tinta);
+}
+
+/* Selector − cantidad +: caja amarilla con borde */
+.selector {
+  display: flex;
+  align-items: center;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--amarillo);
+  box-shadow: 3px 3px 0 var(--tinta);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.selector button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: var(--blanco);
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.selector button:first-child {
+  border-right: var(--borde);
+}
+
+.selector button:last-child {
+  border-left: var(--borde);
+}
+
+.selector button:active {
+  background: var(--tinta);
+  color: var(--amarillo);
+}
+
+.selector span {
+  min-width: 70px;
+  padding: 0 8px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+/* La lista de la compra: una gran tarjeta blanca */
+.lista-compra {
+  margin-top: 40px;
+  padding: 0 18px 20px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra-grande);
+  overflow: hidden;
+}
+
+.lista-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 -18px; /* la cabecera ocupa todo el ancho de la tarjeta */
+  padding: 0 18px;
+  background: var(--amarillo);
+  border-bottom: var(--borde);
+}
+
+.lista-cabecera .titulo-bloque {
+  margin: 12px 0;
+  font-size: 1.4rem;
+}
+
+/* Número de productos: etiqueta coral */
+.lista-cabecera > span {
+  margin-left: auto;
+  padding: 0 10px;
+  border: var(--borde-fino);
+  border-radius: 6px;
+  background: var(--coral);
+  font-weight: 800;
+}
+
+.producto {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  border-bottom: var(--borde-fino);
+  background: transparent;
+  text-align: left;
+}
+
+.casilla {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border: var(--borde-fino);
+  border-radius: 5px;
+  background: var(--blanco);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.producto-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.producto-cantidad {
+  font-weight: 800;
+}
+
+.producto.tachado {
+  opacity: 0.55;
+}
+
+.producto.tachado .producto-texto > span,
+.producto.tachado .producto-cantidad {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+}
+
+.producto.tachado .casilla {
+  background: var(--verde);
+}
+
+.vaciar {
+  margin-top: 18px;
+  padding: 10px 18px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--coral);
+  box-shadow: var(--sombra);
+  font-weight: 800;
+}
+
+/* ---------- Aviso "ya lo tienes en la lista" ---------- */
+
+dialog {
+  max-width: 380px;
+  padding: 22px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--fondo);
+  box-shadow: 8px 8px 0 var(--tinta);
+  color: var(--tinta);
+}
+
+dialog::backdrop {
+  background: rgba(17, 17, 17, 0.55);
+}
+
+.aviso-titulo {
+  margin: 0 0 8px;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.aviso-texto {
+  margin: 0 0 18px;
+}
+
+.aviso-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.aviso-botones button {
+  padding: 10px 16px;
+  border: var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-weight: 700;
+}
+
+.aviso-botones .principal {
+  background: var(--coral);
+  font-weight: 800;
+}

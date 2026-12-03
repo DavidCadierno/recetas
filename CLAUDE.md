@@ -2,6 +2,8 @@
 
 Proyecto de aprendizaje. Soy estudiante de desarrollo web: quiero entender el 100% del proyecto.
 
+**Antes de empezar, lee ESTADO.md: dice qué está hecho y qué falta.** Actualízalo al terminar cada paso.
+
 ## Forma de trabajar
 - HTML, CSS y JavaScript sin frameworks ni librerías. Módulos ES (import/export).
 - Pasos pequeños. Antes de escribir código, explica el plan y espera mi aprobación.
@@ -15,8 +17,9 @@ Proyecto de aprendizaje. Soy estudiante de desarrollo web: quiero entender el 10
 - js/app.js: el director. Es el único script que carga index.html. Pide los datos a datos.js una sola vez, se los reparte a lista.js y despensa.js, y gestiona el cambio de pestañas (esconder una, mostrar otra, sin recargar).
 - js/datos.js: carga categorias.json, recetas.json e ingredientes.json y los entrega a quien los pida.
 - js/lista.js: pestaña Recetas: lista por secciones, buscador y filtros.
-- js/despensa.js: pestaña Despensa (fase 2).
-- js/compra.js: la libreta única de la compra (fase 2). lista.js y despensa.js le piden añadir cosas; solo compra.js escribe en la lista, comprueba duplicados, lanza el aviso y la guarda en localStorage.
+- js/despensa.js: pestaña Despensa con modos Nevera y Compra (hecho).
+- js/cocina.js: modo cocina (Wake Lock para que la pantalla no se apague) y tachar pasos al tocarlos (hecho). Solo escucha clics en lo que pinta lista.js.
+- js/compra.js: la libreta única de la compra (hecho). lista.js y despensa.js le piden añadir cosas; solo compra.js escribe en la lista, comprueba duplicados, lanza el aviso y la guarda en localStorage.
 - data/categorias.json, data/recetas.json, data/ingredientes.json: los datos.
 - img/: fotos de los platos.
 
@@ -31,7 +34,7 @@ Proyecto de aprendizaje. Soy estudiante de desarrollo web: quiero entender el 10
 - Buscador sin distinguir mayúsculas ni tildes.
 - Filtros: un botón por sección más "Todas".
 
-## Fase 2 (cuando la base funcione), de una en una
+## Fase 2, de una en una (hechos: todos)
 1. Modo cocina: Wake Lock API para que la pantalla no se apague.
 2. Tachar pasos al tocarlos.
 3. Calculadora de raciones que recalcula las cantidades.
