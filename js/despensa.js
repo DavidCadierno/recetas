@@ -6,7 +6,7 @@
 import { agregar, cambiarCantidad, alternarTachado, vaciar, obtenerLista, alCambiar, textoCantidad, textoOrigen } from './compra.js';
 
 // Orden de las secciones, como los pasillos del súper. Las que no estén aquí van al final.
-const ORDEN_SECCIONES = ['Verduras', 'Frutas', 'Carnes', 'Pescados', 'Huevos y lácteos', 'Despensa'];
+const ORDEN_SECCIONES = ['Verduras', 'Frutas', 'Carnes', 'Pescados', 'Huevos y lácteos', 'Congelados', 'Despensa', 'Especias', 'Bebidas'];
 
 // Lo que tienes en la nevera también se recuerda en este dispositivo
 const CLAVE_NEVERA = 'recetario-nevera';

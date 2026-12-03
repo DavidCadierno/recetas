@@ -316,6 +316,11 @@ label[for="buscador"] {
   background: var(--amarillo);
 }
 
+/* Etiqueta "Por revisar": escrita pero falta tu visto bueno. Coral suave para distinguirla de "Pendiente" */
+.etiqueta.revisar {
+  background: var(--hover);
+}
+
 .contenido {
   padding: 4px 18px 20px;
 }

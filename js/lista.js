@@ -219,12 +219,14 @@ export function iniciarLista({ categorias, recetas, ingredientes }) {
     // Texto en el que buscará el buscador: nombre del plato + nombres de sus ingredientes
     const textoBusqueda = normalizar([receta.nombre, ...ingredientesReceta.map((i) => i.nombre)].join(' '));
     const pendiente = receta.estado === 'pendiente';
+    const revisar = receta.estado === 'revisar'; // escrita, pero falta tu visto bueno
 
     return `
       <details class="receta" name="receta" data-id="${receta.id}" data-categoria="${receta.categoria}" data-texto="${textoBusqueda}">
         <summary>
           <span class="nombre">${receta.nombre}</span>
           ${pendiente ? '<span class="etiqueta">Pendiente</span>' : ''}
+          ${revisar ? '<span class="etiqueta revisar">Por revisar</span>' : ''}
         </summary>
         <div class="contenido">${htmlContenido(receta, ingredientesReceta, pendiente)}</div>
       </details>`;
@@ -282,6 +284,8 @@ export function iniciarLista({ categorias, recetas, ingredientes }) {
     if (receta.notas) html += `<p class="nota">${receta.notas}</p>`;
     if (receta.fuente) html += `<p><a href="${receta.fuente}" target="_blank" rel="noopener">Ver vídeo original</a></p>`;
     if (pendiente) html += '<p class="aviso">Receta por escribir.</p>';
+    // "falta" es una nota de lo que queda por completar (cantidades, tiempos...)
+    if (receta.falta) html += `<p class="aviso"><strong>Falta:</strong> ${receta.falta}</p>`;
 
     return html;
   }

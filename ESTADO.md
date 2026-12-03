@@ -1,6 +1,6 @@
 # Estado del proyecto: Recetario familiar
 
-Última actualización: 01/12/2026. Resumen para retomar el proyecto en cualquier chat nuevo.
+Última actualización: 03/12/2026. Resumen para retomar el proyecto en cualquier chat nuevo.
 
 ## Qué es
 Web de recetario familiar hecha con HTML, CSS y JavaScript sin frameworks (módulos ES).
@@ -16,8 +16,8 @@ web_recetas/
 ├── css/estilos.css    todo el diseño (colores en variables al principio)
 ├── data/
 │   ├── categorias.json   10 secciones (id, nombre, emoji, orden)
-│   ├── recetas.json      56 platos, todos "pendiente" de escribir
-│   └── ingredientes.json 46 ingredientes (id, nombre, seccion, unidadCompra)
+│   ├── recetas.json      61 platos: 34 "revisar" (escritos, falta tu visto bueno) y 27 "pendiente"
+│   └── ingredientes.json 123 ingredientes (id, nombre, seccion, unidadCompra)
 └── js/
     ├── app.js       el director: carga los datos una vez, los reparte y cambia de pestaña
     ├── datos.js     el almacén: lee los 3 JSON con fetch + Promise.all
@@ -76,14 +76,33 @@ web_recetas/
   - Archivos tocados: `js/cocina.js` (nuevo), `js/lista.js` (botón y pasos como botones), `js/app.js` (llama a `iniciarCocina()`)
     y `css/estilos.css` (sección «Modo cocina y pasos»). La calculadora de raciones sigue igual (probado con la tortilla).
 
+- **Recetas del documento «Recetario – recetas acumuladas» (03/12/2026):** pasadas a `recetas.json` 34 recetas con ingredientes y pasos.
+  - **Nuevo estado `"revisar"`:** receta escrita pero pendiente de mi visto bueno. Sale con la etiqueta coral suave «Por revisar».
+    Al darle el visto bueno, `estado` pasa a `"completa"` y se borra `falta`.
+  - **Nuevo campo `falta`:** qué le queda a la receta (por ejemplo "Cantidades."). Se ve dentro de la receta como «Falta: …».
+  - La tortilla de prueba se cambió por la real del documento (sin cantidades todavía, así que ya no sale la calculadora en ella).
+    La calculadora sale en las que tienen raciones: pasta con emperador, risotto, carrilleras, dan dan noodles y boloñesa tradicional.
+  - Recetas nuevas: Boloñesa tradicional (ragú), Pasta fresca de espinacas, Lasaña de verduras y Lasaña Mumbai (nuevo subgrupo «Lasañas» en Pastas, junto a la Lasaña),
+    Crema de shiitake y portobello (Sopas y cuchara), Concentrado de chai (Cócteles) y Berenjenas chinas (Verduras, pendiente).
+  - Renombradas: Boloñesa → Boloñesa rápida, Carbonara → Carbonara (a la italiana), Pesto con emperador y cítricos → Pasta con emperador y pesto de cítricos,
+    Carrilleras → Carrilleras con ajo, vino y zumo de naranja, Pollo de cereales → Pollo de cereales (nuggets).
+  - Quitadas «Sriracha» y «Chipotle» (el documento dice que son productos, no recetas). Siguen Sriracha mayo y Mayo chipotle.
+  - 77 ingredientes nuevos en `ingredientes.json` y 3 secciones nuevas del súper: Congelados, Especias y Bebidas
+    (añadidas también a `ORDEN_SECCIONES` en `js/despensa.js`).
+  - Archivos tocados: `data/recetas.json`, `data/ingredientes.json`, `js/lista.js` (etiqueta «Por revisar» y «Falta»), `js/despensa.js` y `css/estilos.css` (`.etiqueta.revisar`).
+
 ## Pendiente
-1. **Commit** de los últimos cambios (Despensa, compra, diseño neobrutalista, calculadora de raciones y modo cocina) y revisar con Claude Code cómo se comunican los archivos.
-2. **Email privado de GitHub** en la configuración de git *solo de este proyecto* antes de publicar.
-3. **Escribir recetas reales** (todas están "pendiente" salvo la tortilla de prueba, que hay que sustituir por la real). Se dictan con mis palabras y se pasan al formato JSON.
-   Muchas se basan en Alfredo Vozmediano (avozmechef): guardar el enlace del vídeo en `fuente`.
-4. **Revisar `ingredientes.json`:** se añadieron 37 ingredientes básicos sacados de los platos; quitar o añadir a mi gusto.
+1. **Commit** de los últimos cambios (recetas del documento, y si no se hizo ya: Despensa, compra, diseño, calculadora y modo cocina).
+2. **Email privado antes de publicar:** el repositorio `github.com/DavidCadierno/web_recetas` ya existe y es **privado** (2 commits subidos el 01/12).
+   Los dos commits llevan mi email personal de Hotmail. Antes de hacerlo público hay que volver a firmarlos con el email `@users.noreply.github.com`
+   de github.com/settings/emails y subirlos con `git push --force` (es seguro: el repositorio es solo mío).
+3. **Dar el visto bueno a las recetas «Por revisar»** y completar lo que dice «Falta» en cada una. Se dictan con mis palabras y se pasan al formato JSON.
+   Muchas se basan en Alfredo Vozmediano (avozmechef): guardar el enlace del vídeo en `fuente`. El documento no tenía ningún enlace: hay que decir cuáles son suyas.
+4. **Revisar `ingredientes.json`:** ya son 123; quitar, juntar o añadir a mi gusto. Simplificaciones hechas: «vino de Shaoxing» = vino de arroz,
+   «nata líquida/de cocinar» = una sola nata, y «queso para gratinar» = queso rallado. Los ingredientes sin cantidad se ven sin número, y el check de compra añade 1.
 5. **Fase 2 terminada:** calculadora de raciones, modo cocina y tachar pasos ya están hechos. Probar el modo cocina en el móvil cuando esté en GitHub Pages.
-6. **Publicar:** repositorio público en GitHub + GitHub Pages.
+6. **Publicar:** hacer público el repositorio (tras el punto 2) y activar GitHub Pages: Settings → Pages → rama `main`, carpeta `/ (root)`.
+   La dirección será `https://davidcadierno.github.io/web_recetas/`.
 7. Más adelante: fotos en `img/`, convertir en PWA instalable.
 8. **Retoques del diseño (opcional):** probar el nuevo estilo en el móvil con Live Server y ajustar a mi gusto
    (por ejemplo, el título "Mi recetario" de la referencia o un contador total de platos junto al título necesitarían tocar index.html/lista.js).
@@ -97,6 +116,7 @@ web_recetas/
   "subcategoria": null,
   "etiquetas": [],
   "estado": "completa",
+  "falta": "",
   "tiempo": 40,
   "raciones": 4,
   "descripcion": "",
@@ -113,4 +133,6 @@ web_recetas/
 - `ingrediente` es el **id** de `ingredientes.json`. Si un ingrediente no existe, hay que crearlo allí primero
   (con su `seccion` y su `unidadCompra`).
 - Si `unidad` coincide con la `unidadCompra` del ingrediente, el check de compra añade esa cantidad; si no, añade 1.
-- Al terminar una receta, `estado` pasa de `"pendiente"` a `"completa"`.
+- `estado` puede ser `"pendiente"` (por escribir), `"revisar"` (escrita, falta mi visto bueno) o `"completa"`.
+- `falta` (opcional) dice qué le queda a la receta; se borra al completarla.
+- Al terminar una receta, `estado` pasa a `"completa"`.

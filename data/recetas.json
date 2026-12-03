@@ -1,78 +1,927 @@
 [
   { "id": "croquetas", "nombre": "Croquetas", "categoria": "picoteo", "estado": "pendiente" },
-  { "id": "ensalada-cherries-ricotta", "nombre": "Ensalada de cherries con ricotta", "categoria": "picoteo", "estado": "pendiente" },
-  { "id": "guacamole", "nombre": "Guacamole", "categoria": "picoteo", "estado": "pendiente" },
-  { "id": "patatas-air-fryer", "nombre": "Patatas (air fryer)", "categoria": "picoteo", "etiquetas": ["air fryer"], "estado": "pendiente" },
-  { "id": "revuelto-setas", "nombre": "Revuelto de setas", "categoria": "picoteo", "estado": "pendiente" },
-  { "id": "salmorejo", "nombre": "Salmorejo", "categoria": "picoteo", "estado": "pendiente" },
   {
-    "id": "tortilla-patatas", "nombre": "Tortilla de patatas", "categoria": "picoteo",
-    "estado": "completa", "tiempo": 40, "raciones": 4,
-    "notas": "RECETA DE PRUEBA para la calculadora de raciones. Se sustituirá por la real.",
+    "id": "ensalada-cherries-ricotta",
+    "nombre": "Ensalada de cherries con ricotta",
+    "categoria": "picoteo",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Vale también tomate normal en trozos de bocado.",
     "ingredientes": [
-      { "ingrediente": "huevos", "cantidad": 6, "unidad": "ud" },
-      { "ingrediente": "patata", "cantidad": 0.75, "unidad": "kg" },
-      { "ingrediente": "cebolla", "cantidad": 1, "unidad": "ud" },
-      { "ingrediente": "aceite-oliva", "cantidad": 0.2, "unidad": "l" }
+      { "ingrediente": "tomate-cherry" },
+      { "ingrediente": "aceite-oliva" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "ricotta" }
     ],
-    "pasos": ["Pelar y cortar las patatas y la cebolla.", "Pocharlas en el aceite.", "Batir los huevos, mezclar y cuajar."]
+    "pasos": [
+      "Corta los cherries, o el tomate en trozos de bocado.",
+      "Sala el tomate y mézclalo con aceite.",
+      "Remuévelo un rato hasta que el jugo y el aceite emulsionen un poco.",
+      "Añade la ricotta.",
+      "Termina con un poco de sal y aceite."
+    ]
+  },
+  {
+    "id": "guacamole",
+    "nombre": "Guacamole",
+    "categoria": "picoteo",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Opcional: cilantro y jalapeño u otro chile picante. Se usa zumo de lima.",
+    "ingredientes": [
+      { "ingrediente": "aguacate" },
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "tomate" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "lima" },
+      { "ingrediente": "cilantro" },
+      { "ingrediente": "chile-fresco" }
+    ],
+    "pasos": [
+      "Quita el juguillo y las pepitas del tomate y quédate con la carne.",
+      "Pica la cebolla y el tomate.",
+      "Machaca el aguacate en el molcajete, sin triturarlo del todo.",
+      "Añade la cebolla y el tomate.",
+      "Sazona con sal y zumo de lima.",
+      "Opcional: añade cilantro y jalapeño u otro chile picante."
+    ]
+  },
+  {
+    "id": "patatas-air-fryer",
+    "nombre": "Patatas (air fryer)",
+    "categoria": "picoteo",
+    "etiquetas": ["air fryer"],
+    "estado": "revisar",
+    "falta": "Temperatura y tiempo.",
+    "notas": "Aderezos al gusto.",
+    "ingredientes": [
+      { "ingrediente": "patata" }
+    ],
+    "pasos": [
+      "Corta las patatas finas.",
+      "Aderézalas al gusto.",
+      "Cocínalas en la air fryer."
+    ]
+  },
+  {
+    "id": "revuelto-setas",
+    "nombre": "Revuelto de setas",
+    "categoria": "picoteo",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "El ajo es opcional.",
+    "ingredientes": [
+      { "ingrediente": "setas" },
+      { "ingrediente": "huevos" },
+      { "ingrediente": "ajo" }
+    ],
+    "pasos": [
+      "Opcional: sofríe ajo en la sartén.",
+      "Saltea las setas hasta que estén tiernas.",
+      "Añade el huevo a fuego bajo, sin dejar de remover."
+    ]
+  },
+  {
+    "id": "salmorejo",
+    "nombre": "Salmorejo",
+    "categoria": "picoteo",
+    "estado": "pendiente",
+    "falta": "Cantidades y pasos.",
+    "ingredientes": [
+      { "ingrediente": "tomate" },
+      { "ingrediente": "pan" },
+      { "ingrediente": "aceite-oliva" },
+      { "ingrediente": "ajo" },
+      { "ingrediente": "sal" }
+    ]
+  },
+  {
+    "id": "tortilla-patatas",
+    "nombre": "Tortilla de patatas",
+    "categoria": "picoteo",
+    "estado": "revisar",
+    "falta": "Cantidades, temperaturas del aceite y tiempos.",
+    "notas": "Lleva bastante cebolla. Opcional: alguna yema extra para que quede más cremosa.",
+    "ingredientes": [
+      { "ingrediente": "patata" },
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "huevos" }
+    ],
+    "pasos": [
+      "Pon a pochar la cebolla hasta caramelizarla.",
+      "Pela las patatas.",
+      "Fríe las patatas.",
+      "Bate los huevos, con alguna yema extra si la quieres más cremosa.",
+      "Junta la cebolla y las patatas recién salidas del aceite con el huevo.",
+      "Deja reposar 5 minutos.",
+      "Marca la tortilla en la sartén."
+    ]
   },
 
   { "id": "crema-calabacin", "nombre": "Crema de calabacín", "categoria": "cuchara", "estado": "pendiente" },
   { "id": "crema-calabaza", "nombre": "Crema de calabaza", "categoria": "cuchara", "estado": "pendiente" },
   { "id": "crema-guisantes", "nombre": "Crema de guisantes", "categoria": "cuchara", "estado": "pendiente" },
-  { "id": "garbanzos-carbonara", "nombre": "Garbanzos a la carbonara", "categoria": "cuchara", "estado": "pendiente" },
+  {
+    "id": "crema-shiitake-portobello",
+    "nombre": "Crema de shiitake y portobello",
+    "categoria": "cuchara",
+    "estado": "revisar",
+    "falta": "Tu visto bueno.",
+    "notas": "Un chorro generoso de whisky. Agua: 1 l para el caldo y 150 ml más al final. Setas frescas (portobello). Un poco más de mantequilla para saltearlas.",
+    "ingredientes": [
+      { "ingrediente": "cebolla", "cantidad": 0.5, "unidad": "ud" },
+      { "ingrediente": "mantequilla", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "harina", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "whisky" },
+      { "ingrediente": "shiitake-seca", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "salsa-inglesa" },
+      { "ingrediente": "pimienta-negra" },
+      { "ingrediente": "setas", "cantidad": 350, "unidad": "g" },
+      { "ingrediente": "aceite-oliva" },
+      { "ingrediente": "nata-montar", "cantidad": 150, "unidad": "ml" },
+      { "ingrediente": "vinagre" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "tomillo" }
+    ],
+    "pasos": [
+      "Pica la cebolla muy fina y póchala 5 minutos en bastante aceite con una pizca de sal.",
+      "Añade la mantequilla y, cuando se derrita, la harina; cocina el roux 30 segundos a fuego medio.",
+      "Añade el whisky.",
+      "Añade el litro de agua templada poco a poco, integrándolo con el roux.",
+      "Añade las shiitake deshidratadas, la salsa inglesa y bastante pimienta; tapa y cuece 1 hora.",
+      "Mientras, lamina las setas frescas y saltéalas con mantequilla y aceite hasta dorarlas.",
+      "Tritura el caldo de setas hasta que no tenga grumos y cuélalo.",
+      "Devuélvelo al fuego con los 150 ml de agua y las setas salteadas, reservando unas pocas.",
+      "Llévalo a ebullición, baja el fuego y añade la nata.",
+      "Ajusta de sal, pimienta y vinagre.",
+      "Sirve con las setas reservadas y unas hojas de tomillo."
+    ]
+  },
+  {
+    "id": "garbanzos-carbonara",
+    "nombre": "Garbanzos a la carbonara",
+    "categoria": "cuchara",
+    "estado": "revisar",
+    "falta": "Cantidades y tiempos.",
+    "notas": "Garbanzos ya cocidos. El queso es opcional.",
+    "ingredientes": [
+      { "ingrediente": "garbanzos" },
+      { "ingrediente": "bacon" },
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "nata" },
+      { "ingrediente": "queso-rallado" }
+    ],
+    "pasos": [
+      "Cocina el bacon y retíralo, dejando la grasa en la sartén.",
+      "Pocha la cebolla en esa grasa.",
+      "Devuelve el bacon y añade la nata.",
+      "Añade los garbanzos y déjalos un rato para que cojan sabor.",
+      "Opcional: añade queso."
+    ]
+  },
   { "id": "lentejas", "nombre": "Lentejas", "categoria": "cuchara", "estado": "pendiente" },
   { "id": "sopa-castellana", "nombre": "Sopa castellana (sopa de ajo)", "categoria": "cuchara", "estado": "pendiente" },
-  { "id": "sopa-wonton", "nombre": "Sopa wonton", "categoria": "cuchara", "etiquetas": ["picante", "asiático"], "notas": "Mejor con picante.", "estado": "pendiente" },
+  { "id": "sopa-wonton", "nombre": "Sopa wonton", "categoria": "cuchara", "etiquetas": ["picante", "asiático"], "estado": "pendiente", "notas": "Mejor con picante." },
 
   { "id": "alcachofas", "nombre": "Alcachofas", "categoria": "verduras", "estado": "pendiente" },
-  { "id": "espaguetis-calabacin", "nombre": "Espaguetis de calabacín", "categoria": "verduras", "estado": "pendiente" },
-  { "id": "guisantes-cebolla", "nombre": "Guisantes con cebolla", "categoria": "verduras", "estado": "pendiente" },
-  { "id": "puerro-pure-boniato", "nombre": "Puerro con puré de boniato", "categoria": "verduras", "subcategoria": "Puerros", "estado": "pendiente" },
+  { "id": "berenjenas-chinas", "nombre": "Berenjenas chinas", "categoria": "verduras", "etiquetas": ["asiático"], "estado": "pendiente", "notas": "Pendiente de buscar una buena receta." },
+  {
+    "id": "espaguetis-calabacin",
+    "nombre": "Espaguetis de calabacín",
+    "categoria": "verduras",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Utensilio: espiralizador. La nata es opcional (u otro acompañamiento).",
+    "ingredientes": [
+      { "ingrediente": "calabacin" },
+      { "ingrediente": "ajo" },
+      { "ingrediente": "nata" }
+    ],
+    "pasos": [
+      "Corta el calabacín en tiras finas con el espiralizador.",
+      "Saltéalo con ajo.",
+      "Opcional: añade nata u otro acompañamiento al gusto."
+    ]
+  },
+  {
+    "id": "guisantes-cebolla",
+    "nombre": "Guisantes con cebolla",
+    "categoria": "verduras",
+    "estado": "revisar",
+    "falta": "Cantidades y tiempos.",
+    "notas": "Opcional: bacon o jamón.",
+    "ingredientes": [
+      { "ingrediente": "guisantes" },
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "bacon" }
+    ],
+    "pasos": [
+      "Opcional: sofríe un poco de bacon o jamón.",
+      "Pocha la cebolla.",
+      "Añade los guisantes."
+    ]
+  },
+  {
+    "id": "puerro-pure-boniato",
+    "nombre": "Puerro con puré de boniato",
+    "categoria": "verduras",
+    "subcategoria": "Puerros",
+    "estado": "revisar",
+    "falta": "Borrador: cantidades, tiempos y detalle del puré.",
+    "ingredientes": [
+      { "ingrediente": "puerro" },
+      { "ingrediente": "boniato" }
+    ],
+    "pasos": [
+      "Quita las capas exteriores del puerro y quédate con lo más tierno.",
+      "Cuece los puerros.",
+      "Cuece los boniatos aparte.",
+      "Haz un puré con los boniatos.",
+      "Marca ligeramente los puerros en la sartén.",
+      "Sirve los puerros sobre el puré."
+    ]
+  },
   { "id": "puerro-texturas", "nombre": "Puerro en varias texturas", "categoria": "verduras", "subcategoria": "Puerros", "estado": "pendiente" },
   { "id": "tartaleta-puerros", "nombre": "Tartaleta de puerros", "categoria": "verduras", "subcategoria": "Puerros", "estado": "pendiente" },
   { "id": "repollo-horno", "nombre": "Repollo al horno", "categoria": "verduras", "estado": "pendiente" },
   { "id": "setas", "nombre": "Setas", "categoria": "verduras", "estado": "pendiente" },
 
-  { "id": "pasta-bolonesa", "nombre": "Boloñesa", "categoria": "pastas", "estado": "pendiente" },
-  { "id": "pasta-carbonara", "nombre": "Carbonara", "categoria": "pastas", "estado": "pendiente" },
-  { "id": "lasana", "nombre": "Lasaña", "categoria": "pastas", "estado": "pendiente" },
+  {
+    "id": "pasta-bolonesa",
+    "nombre": "Boloñesa rápida",
+    "categoria": "pastas",
+    "estado": "revisar",
+    "falta": "Cantidades y tiempo de cocción.",
+    "notas": "Carne picada de ternera. El queso para gratinar es opcional.",
+    "ingredientes": [
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "ajo" },
+      { "ingrediente": "carne-picada" },
+      { "ingrediente": "tomate-concentrado", "cantidad": 2, "unidad": "cucharada" },
+      { "ingrediente": "tomate-triturado" },
+      { "ingrediente": "tomate-frito" },
+      { "ingrediente": "queso-rallado" }
+    ],
+    "pasos": [
+      "Pocha la cebolla.",
+      "Añade el ajo un poco después.",
+      "Retira el sofrito de la sartén.",
+      "Tuesta la carne a fuego bajo para que quede sedosa.",
+      "Devuelve el sofrito y déjalo un rato con la carne.",
+      "Añade el tomate concentrado.",
+      "Añade el tomate triturado.",
+      "Termina con un chorrito de tomate frito.",
+      "Opcional: gratina con queso."
+    ]
+  },
+  {
+    "id": "pasta-carbonara",
+    "nombre": "Carbonara (a la italiana)",
+    "categoria": "pastas",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Solo yemas de huevo. Queso: pecorino, parmesano o el que haya. Guarda agua de la cocción de la pasta.",
+    "ingredientes": [
+      { "ingrediente": "pasta" },
+      { "ingrediente": "guanciale" },
+      { "ingrediente": "huevos" },
+      { "ingrediente": "parmesano" },
+      { "ingrediente": "pimienta-negra" }
+    ],
+    "pasos": [
+      "Cuece la pasta y reserva agua de la cocción.",
+      "Tuesta el guanciale a fuego bajo hasta que quede bien dorado.",
+      "Saca el guanciale y guarda la grasa.",
+      "Emulsiona la grasa con las yemas, el queso, la pimienta negra y un poco de agua de la cocción.",
+      "Mezcla la pasta con la crema y el guanciale."
+    ]
+  },
+  {
+    "id": "lasana",
+    "nombre": "Lasaña",
+    "categoria": "pastas",
+    "subcategoria": "Lasañas",
+    "estado": "revisar",
+    "falta": "Tu visto bueno.",
+    "notas": "Placas de pasta normal o de pasta fresca de espinacas (ver su receta), a elegir. Lleva el ragú de la Boloñesa tradicional (ver su receta). Bechamel: 80 g de mantequilla, 80 g de harina, 1 l de leche entera, sal y nuez moscada; aparte, más mantequilla para la fuente y por encima.",
+    "ingredientes": [
+      { "ingrediente": "placas-lasana" },
+      { "ingrediente": "parmesano", "cantidad": 200, "unidad": "g" },
+      { "ingrediente": "mantequilla", "cantidad": 80, "unidad": "g" },
+      { "ingrediente": "harina", "cantidad": 80, "unidad": "g" },
+      { "ingrediente": "leche", "cantidad": 1, "unidad": "l" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "nuez-moscada" }
+    ],
+    "pasos": [
+      "Bechamel: derrite la mantequilla en una cacerola hasta que burbujee.",
+      "Bechamel: añade la harina y cocínala con varillas unos 30 segundos, hasta que deje de oler a crudo.",
+      "Bechamel: añade la leche poco a poco, mejor caliente, sin dejar de batir.",
+      "Bechamel: sazona con sal y nuez moscada.",
+      "Unta la base y las paredes de la fuente con mantequilla.",
+      "Cuece las placas según el paquete, o 20 segundos cada una si son frescas, y déjalas sobre trapos limpios.",
+      "Cubre la base con una capa fina de boloñesa y bechamel.",
+      "Monta capas de pasta, boloñesa, bechamel y bastante parmesano; repite dos veces más.",
+      "Termina con una capa de bechamel, mucho parmesano y trocitos de mantequilla por encima.",
+      "Hornea a 200 °C unos 20 minutos, hasta que gratine.",
+      "Déjala reposar 15 minutos fuera del horno antes de servir."
+    ]
+  },
+  {
+    "id": "bolonesa-tradicional",
+    "nombre": "Boloñesa tradicional (ragú)",
+    "categoria": "pastas",
+    "subcategoria": "Lasañas",
+    "estado": "revisar",
+    "falta": "Tu visto bueno.",
+    "tiempo": 210,
+    "raciones": 6,
+    "notas": "Para la lasaña. Da para 6–8 personas. Carne picada de ternera, y de cerdo (o salchichas o butifarra). Vino blanco seco, leche entera y caldo de carne. Opcional: 2 cantos de parmesano.",
+    "ingredientes": [
+      { "ingrediente": "cebolla", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "zanahoria", "cantidad": 2, "unidad": "ud" },
+      { "ingrediente": "apio", "cantidad": 2, "unidad": "tallos" },
+      { "ingrediente": "ajo", "cantidad": 3, "unidad": "diente" },
+      { "ingrediente": "carne-picada", "cantidad": 500, "unidad": "g" },
+      { "ingrediente": "carne-picada-cerdo", "cantidad": 500, "unidad": "g" },
+      { "ingrediente": "aceite-oliva" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "pimienta-negra" },
+      { "ingrediente": "cayena", "cantidad": 1, "unidad": "cucharadita" },
+      { "ingrediente": "comino", "cantidad": 1, "unidad": "cucharadita" },
+      { "ingrediente": "vino-blanco", "cantidad": 250, "unidad": "ml" },
+      { "ingrediente": "leche", "cantidad": 250, "unidad": "ml" },
+      { "ingrediente": "tomate-triturado", "cantidad": 400, "unidad": "g" },
+      { "ingrediente": "caldo", "cantidad": 1, "unidad": "l" },
+      { "ingrediente": "laurel" },
+      { "ingrediente": "parmesano" }
+    ],
+    "pasos": [
+      "Pica la cebolla, las zanahorias, el apio y el ajo.",
+      "Sofríe el ajo y los chiles secos en aceite 30 segundos a fuego medio-alto.",
+      "Añade la cebolla, la zanahoria y el apio y sofríe 5–6 minutos, hasta que la cebolla empiece a ponerse translúcida.",
+      "Añade las carnes y dóralas un poco.",
+      "Añade el comino y deja que suelte aroma.",
+      "Añade el vino y redúcelo del todo.",
+      "Añade la leche y redúcela del todo.",
+      "Añade el tomate y el caldo y lleva a ebullición.",
+      "Añade el laurel y, si quieres, los cantos de parmesano.",
+      "Cuece 2–3 horas con la olla medio tapada, hasta que quede un ragú cremoso."
+    ]
+  },
+  {
+    "id": "pasta-fresca-espinacas",
+    "nombre": "Pasta fresca de espinacas",
+    "categoria": "pastas",
+    "subcategoria": "Lasañas",
+    "estado": "revisar",
+    "falta": "Tu visto bueno.",
+    "notas": "Para las placas de lasaña. Harina de fuerza y huevos L.",
+    "ingredientes": [
+      { "ingrediente": "harina", "cantidad": 500, "unidad": "g" },
+      { "ingrediente": "espinacas", "cantidad": 50, "unidad": "g" },
+      { "ingrediente": "huevos", "cantidad": 5, "unidad": "ud" }
+    ],
+    "pasos": [
+      "Tritura la harina con las espinacas en un procesador.",
+      "Haz un volcán con la harina y casca los huevos en el centro.",
+      "Bate los huevos con un tenedor, incorporando la harina poco a poco.",
+      "Amasa a mano 3–4 minutos, hasta que la masa sea elástica.",
+      "Divídela en dos bolas, envuélvelas en film y déjalas reposar 30 minutos.",
+      "Estira la masa con rodillo hasta que se vea la sombra de la mano a través.",
+      "Recorta las placas del tamaño de la fuente."
+    ]
+  },
+  {
+    "id": "lasana-verduras",
+    "nombre": "Lasaña de verduras",
+    "categoria": "pastas",
+    "subcategoria": "Lasañas",
+    "estado": "revisar",
+    "falta": "Cantidades, temperatura y tiempo de horno, y si las placas se cuecen antes.",
+    "notas": "La bechamel es la de la receta de Lasaña. Opcional: setas y un toque picante.",
+    "ingredientes": [
+      { "ingrediente": "placas-lasana" },
+      { "ingrediente": "calabacin" },
+      { "ingrediente": "pimiento-rojo" },
+      { "ingrediente": "pimiento-verde" },
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "ajo" },
+      { "ingrediente": "berenjena" },
+      { "ingrediente": "zanahoria" },
+      { "ingrediente": "puerro" },
+      { "ingrediente": "tomate" },
+      { "ingrediente": "tomate-frito" },
+      { "ingrediente": "queso-rallado" },
+      { "ingrediente": "setas" }
+    ],
+    "pasos": [
+      "Haz un pisto con las verduras.",
+      "Añade el tomate natural y la salsa de tomate.",
+      "Opcional: dale un toque picante a las verduras.",
+      "Prepara la bechamel.",
+      "Monta capas de placa, verduras y bechamel; repite dos veces más.",
+      "Opcional: pon queso también entre capas.",
+      "Termina con queso rallado por encima y gratina."
+    ]
+  },
+  { "id": "lasana-mumbai", "nombre": "Lasaña Mumbai (GoXO, Dabiz Muñoz)", "categoria": "pastas", "subcategoria": "Lasañas", "estado": "pendiente", "notas": "Avanzada, pendiente de revisar." },
   { "id": "mac-and-cheese", "nombre": "Mac and cheese", "categoria": "pastas", "estado": "pendiente" },
-  { "id": "macarrones-vodka", "nombre": "Macarrones a la vodka", "categoria": "pastas", "estado": "pendiente" },
+  {
+    "id": "macarrones-vodka",
+    "nombre": "Macarrones a la vodka",
+    "categoria": "pastas",
+    "estado": "revisar",
+    "falta": "Cantidades y tiempos.",
+    "notas": "Macarrones. Opcional: carne.",
+    "ingredientes": [
+      { "ingrediente": "pasta" },
+      { "ingrediente": "ajo" },
+      { "ingrediente": "tomate-concentrado", "cantidad": 2, "unidad": "cucharada" },
+      { "ingrediente": "tomate-triturado" },
+      { "ingrediente": "nata" },
+      { "ingrediente": "queso-rallado" },
+      { "ingrediente": "vodka" }
+    ],
+    "pasos": [
+      "Opcional: marca la carne en la sartén y resérvala.",
+      "Sofríe el ajo.",
+      "Añade el tomate concentrado.",
+      "Añade el tomate triturado y deja que se integre.",
+      "Añade la nata y el queso.",
+      "Añade el vodka y déjalo unos 5 minutos.",
+      "Opcional: vuelve a añadir la carne.",
+      "Añade los macarrones."
+    ]
+  },
   { "id": "noquis-calabaza", "nombre": "Ñoquis de calabaza", "categoria": "pastas", "estado": "pendiente" },
-  { "id": "pesto-emperador-citricos", "nombre": "Pesto con emperador y cítricos", "categoria": "pastas", "estado": "pendiente" },
-  { "id": "pizza-barbacoa", "nombre": "Barbacoa", "categoria": "pastas", "subcategoria": "Pizzas", "estado": "pendiente" },
-  { "id": "pizza-carbonara", "nombre": "Carbonara", "categoria": "pastas", "subcategoria": "Pizzas", "estado": "pendiente" },
-  { "id": "dan-dan-noodles", "nombre": "Dan dan noodles", "categoria": "pastas", "subcategoria": "Wok y fideos asiáticos", "etiquetas": ["asiático"], "estado": "pendiente" },
-  { "id": "fideos-cacahuete-sriracha", "nombre": "Fideos con crema de cacahuete y sriracha", "categoria": "pastas", "subcategoria": "Wok y fideos asiáticos", "etiquetas": ["asiático", "picante"], "estado": "pendiente" },
+  {
+    "id": "pesto-emperador-citricos",
+    "nombre": "Pasta con emperador y pesto de cítricos",
+    "categoria": "pastas",
+    "estado": "revisar",
+    "falta": "Nada: solo tu visto bueno.",
+    "raciones": 4,
+    "notas": "Pesto: ralladura de ½ naranja y ½ limón, almendras, pistachos, alcaparras, eneldo, albahaca (solo hojas), quesos y 100 g de aceite. Pasta: macarrón o pasta corta, emperador en dados de 2 cm salpimentados, ajo, 30 g de aceite y 30 g de zumo de limón. Utensilio: picadora o batidora de vaso.",
+    "ingredientes": [
+      { "ingrediente": "naranja", "cantidad": 0.5, "unidad": "ud" },
+      { "ingrediente": "limon", "cantidad": 0.5, "unidad": "ud" },
+      { "ingrediente": "almendras", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "pistachos", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "alcaparras", "cantidad": 1, "unidad": "cucharada" },
+      { "ingrediente": "eneldo", "cantidad": 4, "unidad": "ramitas" },
+      { "ingrediente": "albahaca", "cantidad": 3, "unidad": "ramitas" },
+      { "ingrediente": "queso-oveja", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "parmesano", "cantidad": 20, "unidad": "g" },
+      { "ingrediente": "aceite-oliva", "cantidad": 130, "unidad": "g" },
+      { "ingrediente": "pasta", "cantidad": 320, "unidad": "g" },
+      { "ingrediente": "emperador", "cantidad": 300, "unidad": "g" },
+      { "ingrediente": "ajo", "cantidad": 1, "unidad": "diente" },
+      { "ingrediente": "limon", "cantidad": 30, "unidad": "g" },
+      { "ingrediente": "sal" }
+    ],
+    "pasos": [
+      "Tritura las ralladuras, las almendras, los pistachos, las alcaparras, el eneldo, la albahaca y los quesos hasta que quede una pasta gruesa.",
+      "Añade el aceite y bate unos segundos, solo hasta integrarlo. Reserva.",
+      "Cuece la pasta en agua con sal según el paquete.",
+      "Pica el ajo y dóralo a fuego bajo en el aceite.",
+      "Añade el emperador y cocínalo a fuego bajo, moviéndolo de vez en cuando, hasta que esté justo hecho y siga jugoso.",
+      "Añade el zumo de limón y retira del fuego.",
+      "Escurre la pasta y mézclala con el emperador, su jugo y el pesto."
+    ]
+  },
+  {
+    "id": "pizza-barbacoa",
+    "nombre": "Barbacoa",
+    "categoria": "pastas",
+    "subcategoria": "Pizzas",
+    "estado": "revisar",
+    "falta": "Cantidades, masa, temperatura y tiempo.",
+    "notas": "Carne picada, mejor de ternera. Opcional: pimiento, cebolla y maíz.",
+    "ingredientes": [
+      { "ingrediente": "masa-pizza" },
+      { "ingrediente": "salsa-barbacoa" },
+      { "ingrediente": "carne-picada" },
+      { "ingrediente": "queso-rallado" },
+      { "ingrediente": "pimiento-verde" }
+    ],
+    "pasos": [
+      "Extiende la salsa barbacoa sobre la masa como base.",
+      "Reparte la carne picada en trocitos pequeños.",
+      "Añade el queso.",
+      "Opcional: añade pimiento, cebolla y maíz, cortados muy pequeños para que la porción no pese y no se desmorone."
+    ]
+  },
+  {
+    "id": "pizza-carbonara",
+    "nombre": "Carbonara",
+    "categoria": "pastas",
+    "subcategoria": "Pizzas",
+    "estado": "revisar",
+    "falta": "Cantidades, masa, temperatura y tiempo.",
+    "notas": "Guanciale o bacon. Del huevo, solo la yema.",
+    "ingredientes": [
+      { "ingrediente": "masa-pizza" },
+      { "ingrediente": "creme-fraiche" },
+      { "ingrediente": "guanciale" },
+      { "ingrediente": "queso-rallado" },
+      { "ingrediente": "huevos", "cantidad": 1, "unidad": "ud" }
+    ],
+    "pasos": [
+      "Extiende la crème fraîche sobre la masa como base.",
+      "Reparte el guanciale (o bacon).",
+      "Añade el queso.",
+      "Rompe una yema por encima y repártela por toda la pizza."
+    ]
+  },
+  {
+    "id": "dan-dan-noodles",
+    "nombre": "Dan dan noodles",
+    "categoria": "pastas",
+    "subcategoria": "Wok y fideos asiáticos",
+    "etiquetas": ["asiático"],
+    "estado": "revisar",
+    "falta": "El aceite de chiles: no te convence el asiático, y sus pasos están sin escribir.",
+    "raciones": 2,
+    "notas": "Salsa: pasta de sésamo (o crema de cacahuete), soja, azúcar, 2 g de cinco especias, pimienta de Sichuan, ajo picado fino y 125 ml de aceite de chiles. Carne: cerdo, vino de Shaoxing, hoisin, soja oscura y 1 g de cinco especias. Aceite de chiles sichuanés (opcional, a revisar): 10 g de pimienta de Sichuan en grano, 2 anises estrellados, 250 ml de aceite de girasol y 35 g de cayenas trituradas; se empieza calentando la pimienta, el anís y el aceite a 165 °C.",
+    "ingredientes": [
+      { "ingrediente": "pasta-sesamo", "cantidad": 2, "unidad": "cucharadita" },
+      { "ingrediente": "salsa-soja", "cantidad": 45, "unidad": "ml" },
+      { "ingrediente": "azucar", "cantidad": 6, "unidad": "g" },
+      { "ingrediente": "cinco-especias", "cantidad": 3, "unidad": "g" },
+      { "ingrediente": "pimienta-sichuan", "cantidad": 2, "unidad": "g" },
+      { "ingrediente": "ajo", "cantidad": 2, "unidad": "diente" },
+      { "ingrediente": "carne-picada-cerdo", "cantidad": 175, "unidad": "g" },
+      { "ingrediente": "vino-arroz", "cantidad": 20, "unidad": "ml" },
+      { "ingrediente": "salsa-hoisin", "cantidad": 20, "unidad": "g" },
+      { "ingrediente": "salsa-soja-oscura", "cantidad": 8, "unidad": "ml" },
+      { "ingrediente": "sui-mi-ya-cai", "cantidad": 50, "unidad": "g" },
+      { "ingrediente": "cacahuetes" },
+      { "ingrediente": "noodles", "cantidad": 200, "unidad": "g" },
+      { "ingrediente": "bok-choy" },
+      { "ingrediente": "cebollino" },
+      { "ingrediente": "aceite-girasol" }
+    ],
+    "pasos": [
+      "Mezcla todos los ingredientes de la salsa en un bol.",
+      "Dora la carne a fuego alto con un poco de aceite, desmenuzándola.",
+      "Añade el vino de Shaoxing, la hoisin, la soja oscura y las cinco especias, y reduce hasta que no quede líquido.",
+      "Fríe el Sui Mi Ya Cai en bastante aceite a fuego medio-alto 3–4 minutos, hasta que esté crujiente.",
+      "Cuece los noodles según el paquete y escúrrelos.",
+      "Escalda la verdura de hoja 30 segundos en la misma agua y pásala a agua helada.",
+      "Mezcla la salsa con dos cucharadas del agua de cocción.",
+      "Emplata: noodles, salsa, Sui Mi Ya Cai, carne, verdura, cacahuetes y cebollino."
+    ]
+  },
+  {
+    "id": "fideos-cacahuete-sriracha",
+    "nombre": "Fideos con crema de cacahuete y sriracha",
+    "categoria": "pastas",
+    "subcategoria": "Wok y fideos asiáticos",
+    "etiquetas": ["asiático", "picante"],
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Fideos chinos tipo espagueti. Guarda agua de la cocción.",
+    "ingredientes": [
+      { "ingrediente": "noodles" },
+      { "ingrediente": "sriracha" },
+      { "ingrediente": "salsa-soja" },
+      { "ingrediente": "crema-cacahuete" }
+    ],
+    "pasos": [
+      "Cuece los fideos y reserva un poco del agua de cocción.",
+      "En un bol aparte, mezcla la sriracha, la salsa de soja, la crema de cacahuete y un poco del agua de cocción.",
+      "Añade los fideos a la salsa."
+    ]
+  },
   { "id": "pad-thai", "nombre": "Pad thai", "categoria": "pastas", "subcategoria": "Wok y fideos asiáticos", "etiquetas": ["asiático"], "estado": "pendiente" },
 
-  { "id": "arroz-cubana", "nombre": "Arroz a la cubana", "categoria": "arroces", "estado": "pendiente" },
-  { "id": "arroz-setas-secreto-alcachofas", "nombre": "Arroz con setas, secreto ibérico y alcachofas", "categoria": "arroces", "estado": "pendiente" },
+  {
+    "id": "arroz-cubana",
+    "nombre": "Arroz a la cubana",
+    "categoria": "arroces",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Opcional: plátano y una proteína al gusto (filetes de pollo, salchichas…).",
+    "ingredientes": [
+      { "ingrediente": "arroz" },
+      { "ingrediente": "tomate-frito" },
+      { "ingrediente": "huevos" },
+      { "ingrediente": "platano" }
+    ],
+    "pasos": [
+      "Cuece el arroz.",
+      "Calienta el tomate frito.",
+      "Haz el huevo a la plancha o como prefieras.",
+      "Opcional: cocina la proteína que elijas.",
+      "Opcional: fríe el plátano."
+    ]
+  },
+  {
+    "id": "arroz-setas-secreto-alcachofas",
+    "nombre": "Arroz con setas, secreto ibérico y alcachofas",
+    "categoria": "arroces",
+    "estado": "revisar",
+    "falta": "Cantidades y tiempos.",
+    "notas": "Secreto o pluma ibérica.",
+    "ingredientes": [
+      { "ingrediente": "arroz" },
+      { "ingrediente": "secreto" },
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "setas" },
+      { "ingrediente": "salmorreta" },
+      { "ingrediente": "caldo" },
+      { "ingrediente": "alcachofa" },
+      { "ingrediente": "sal" }
+    ],
+    "pasos": [
+      "Marca el secreto o la pluma en la paellera y apártalo.",
+      "Pocha la cebolla en esa grasa.",
+      "Añade las setas.",
+      "Devuelve la carne y añade la salmorreta.",
+      "Con el sofrito bien hecho, añade el caldo.",
+      "Añade el arroz.",
+      "Aparte, cuece las alcachofas y ábrelas en flor.",
+      "Marca las flores de alcachofa en la sartén con un poco de sal.",
+      "Coloca las alcachofas encima del arroz y sirve."
+    ]
+  },
   { "id": "arroz-negro", "nombre": "Arroz negro", "categoria": "arroces", "estado": "pendiente" },
-  { "id": "curry-japones", "nombre": "Curry japonés con arroz", "categoria": "arroces", "etiquetas": ["asiático"], "descripcion": "Salsa de curry con cebolla caramelizada, manzana y leche de coco.", "estado": "pendiente" },
-  { "id": "risotto-setas", "nombre": "Risotto de setas", "categoria": "arroces", "estado": "pendiente" },
+  {
+    "id": "curry-japones",
+    "nombre": "Curry japonés con arroz",
+    "categoria": "arroces",
+    "etiquetas": ["asiático"],
+    "estado": "revisar",
+    "falta": "Cantidades y tiempos.",
+    "descripcion": "Salsa de curry con cebolla caramelizada, manzana y leche de coco.",
+    "notas": "Lleva varias cebollas.",
+    "ingredientes": [
+      { "ingrediente": "cebolla" },
+      { "ingrediente": "manzana" },
+      { "ingrediente": "mantequilla" },
+      { "ingrediente": "harina" },
+      { "ingrediente": "curry" },
+      { "ingrediente": "leche-coco" },
+      { "ingrediente": "arroz" }
+    ],
+    "pasos": [
+      "Pocha las cebollas a fuego bajo hasta caramelizarlas.",
+      "Añade la manzana rallada y déjalo un rato.",
+      "Añade mantequilla, harina y curry para hacer un roux; el curry, que se note sin pasarse.",
+      "Añade la leche de coco en la sartén y deja que se integre.",
+      "Tritura la salsa hasta que quede bien fina.",
+      "Sírvelo con arroz blanco."
+    ]
+  },
+  {
+    "id": "risotto-setas",
+    "nombre": "Risotto de setas",
+    "categoria": "arroces",
+    "estado": "revisar",
+    "falta": "Cantidad de setas.",
+    "raciones": 4,
+    "notas": "Setas variadas (boletus, rebozuelos, senderuelas…). Caldo de verduras o de ave. Cebolla pequeña.",
+    "ingredientes": [
+      { "ingrediente": "arroz", "cantidad": 350, "unidad": "g" },
+      { "ingrediente": "setas" },
+      { "ingrediente": "cebolla", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "ajo", "cantidad": 2, "unidad": "diente" },
+      { "ingrediente": "vino-blanco", "cantidad": 1, "unidad": "vaso" },
+      { "ingrediente": "caldo", "cantidad": 1, "unidad": "l" },
+      { "ingrediente": "nata", "cantidad": 75, "unidad": "ml" },
+      { "ingrediente": "mantequilla", "cantidad": 75, "unidad": "g" },
+      { "ingrediente": "parmesano", "cantidad": 100, "unidad": "g" },
+      { "ingrediente": "sal" }
+    ],
+    "pasos": [
+      "Si las setas son deshidratadas, hidrátalas en poca agua templada y guarda esa agua para el caldo.",
+      "Calienta el caldo en una cazuela aparte.",
+      "Pica muy fino la cebolla y el ajo.",
+      "Pocha la cebolla y el ajo en la mantequilla, en una sartén grande.",
+      "Añade las setas y rehógalas.",
+      "Añade el arroz y rehógalo un par de minutos.",
+      "Añade el vino blanco.",
+      "Ve añadiendo el caldo cazo a cazo, sin dejar de remover.",
+      "Al final, añade la nata, el parmesano recién rallado y la sal."
+    ]
+  },
 
-  { "id": "carrilleras", "nombre": "Carrilleras", "categoria": "carnes", "estado": "pendiente" },
+  {
+    "id": "carrilleras",
+    "nombre": "Carrilleras con ajo, vino y zumo de naranja",
+    "categoria": "carnes",
+    "estado": "revisar",
+    "falta": "Mejorarla (lo dice tu documento).",
+    "tiempo": 120,
+    "raciones": 4,
+    "notas": "Cantidades con margen: 3–4 ajos, 1–2 zanahorias, 150–200 ml de vino (tinto, blanco o Pedro Ximénez), zumo de 1–2 naranjas y 200–500 ml de caldo o agua (hasta casi cubrir). Carrilleras de cerdo o ternera. Tomillo o romero. Opcional: ralladura de naranja. En olla exprés, 25–40 minutos.",
+    "ingredientes": [
+      { "ingrediente": "carrillera", "cantidad": 8, "unidad": "ud" },
+      { "ingrediente": "ajo", "cantidad": 3, "unidad": "diente" },
+      { "ingrediente": "cebolla", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "zanahoria", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "vino-tinto", "cantidad": 150, "unidad": "ml" },
+      { "ingrediente": "naranja", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "caldo", "cantidad": 200, "unidad": "ml" },
+      { "ingrediente": "aceite-oliva" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "pimienta-negra" },
+      { "ingrediente": "tomillo" }
+    ],
+    "pasos": [
+      "Salpimienta las carrilleras.",
+      "Dóralas a fuego fuerte en una cazuela con aceite y resérvalas.",
+      "En el mismo aceite, pocha a fuego medio el ajo, la cebolla y la zanahoria.",
+      "Devuelve las carrilleras y añade el vino; deja que hierva unos minutos para que se evapore el alcohol.",
+      "Añade el zumo de naranja, las hierbas y el caldo o agua.",
+      "Cocina tapado a fuego lento 1,5–2 horas, vigilando que no se quede sin líquido. En olla exprés, 25–40 minutos.",
+      "Saca las carrilleras y tritura la salsa; redúcela si está muy líquida.",
+      "Devuelve la salsa a la carne y dale un hervor de unos 5 minutos."
+    ]
+  },
   { "id": "contramuslo", "nombre": "Contramuslo", "categoria": "carnes", "estado": "pendiente" },
   { "id": "costillar-bbq", "nombre": "Costillar BBQ", "categoria": "carnes", "etiquetas": ["baja temperatura"], "estado": "pendiente" },
-  { "id": "gyozas-cerdo", "nombre": "Gyozas de cerdo", "categoria": "carnes", "etiquetas": ["asiático"], "estado": "pendiente" },
+  {
+    "id": "gyozas-cerdo",
+    "nombre": "Gyozas de cerdo",
+    "categoria": "carnes",
+    "etiquetas": ["asiático"],
+    "estado": "revisar",
+    "falta": "Cantidades de la masa, reposo de la masa y el aceite de chiles.",
+    "notas": "Masa: harina de trigo, sal y agua hirviendo. Relleno: carne, jengibre, vino de arroz (o blanco), ajo, 1 cucharada de soja y, si quieres, pimienta blanca. Salsa: 75 ml de soja, 25 ml de vinagre de arroz y sésamo. Para servir, opcional: aceite de chiles (no asiático; a revisar).",
+    "ingredientes": [
+      { "ingrediente": "harina" },
+      { "ingrediente": "sal" },
+      { "ingrediente": "carne-picada-cerdo", "cantidad": 750, "unidad": "g" },
+      { "ingrediente": "jengibre", "cantidad": 3, "unidad": "cm" },
+      { "ingrediente": "vino-arroz", "cantidad": 1, "unidad": "cucharada" },
+      { "ingrediente": "ajo", "cantidad": 1, "unidad": "diente" },
+      { "ingrediente": "salsa-soja", "cantidad": 1, "unidad": "cucharada" },
+      { "ingrediente": "salsa-soja", "cantidad": 75, "unidad": "ml" },
+      { "ingrediente": "vinagre-arroz", "cantidad": 25, "unidad": "ml" },
+      { "ingrediente": "sesamo" },
+      { "ingrediente": "aceite-girasol" }
+    ],
+    "pasos": [
+      "Mezcla la harina con la sal en un bol.",
+      "Añade el agua hirviendo y mezcla con una espátula hasta hidratar toda la harina.",
+      "Amasa y deja reposar la masa (detalle pendiente).",
+      "Ralla el jengibre y el ajo.",
+      "Mezcla con la mano la carne, el vino de arroz, la soja, el jengibre, el ajo y, si quieres, la pimienta blanca, girando siempre en la misma dirección hasta que quede pastosa y se pegue al bol.",
+      "Tapa el relleno con film y guárdalo en la nevera.",
+      "Divide la masa en 4 trozos, forma cilindros de unos 2 cm de diámetro, tápalos y déjalos reposar 20 minutos.",
+      "Corta cada cilindro en 16 trozos iguales.",
+      "Aplasta cada trozo con la palma, con el corte hacia arriba.",
+      "Estíralo con el rodillo de fuera hacia dentro, girándolo, para que el centro quede más grueso que el borde.",
+      "Pon una cucharadita de relleno en el centro.",
+      "Humedece la mitad del borde con agua y cierra la gyoza con el plisado que quieras.",
+      "Mezcla la soja, el vinagre de arroz y el sésamo para la salsa.",
+      "Dora las gyozas 2 minutos por debajo en una sartén antiadherente con un poco de aceite de girasol, a fuego medio.",
+      "Añade agua fría, tapa y cocínalas 4 minutos a fuego medio-bajo.",
+      "Sírvelas con la salsa y, si quieres, aceite de chiles."
+    ]
+  },
   { "id": "pollo-asado", "nombre": "Pollo asado", "categoria": "carnes", "estado": "pendiente" },
-  { "id": "pollo-cereales", "nombre": "Pollo de cereales", "categoria": "carnes", "estado": "pendiente" },
+  {
+    "id": "pollo-cereales",
+    "nombre": "Pollo de cereales (nuggets)",
+    "categoria": "carnes",
+    "estado": "revisar",
+    "falta": "Cantidades, temperatura y tiempos.",
+    "notas": "Mejor con contramuslo. Especias al gusto para el adobo.",
+    "ingredientes": [
+      { "ingrediente": "contramuslo" },
+      { "ingrediente": "yogur-griego" },
+      { "ingrediente": "cereales" }
+    ],
+    "pasos": [
+      "Corta el pollo en piezas de un par de bocados.",
+      "Marínalo en yogur griego con especias; cuanto más tiempo, mejor.",
+      "Muele un poco los cereales, sin dejarlos en polvo.",
+      "Reboza el pollo en los cereales.",
+      "Cocínalo en la air fryer."
+    ]
+  },
 
   { "id": "gambas-ajillo", "nombre": "Gambas al ajillo", "categoria": "pescados", "estado": "pendiente" },
   { "id": "salmon", "nombre": "Salmón", "categoria": "pescados", "estado": "pendiente" },
 
-  { "id": "caldo-pollo", "nombre": "Caldo de pollo", "categoria": "fondos", "estado": "pendiente", "ingredientes": [{ "ingrediente": "carcasa-pollo" }, { "ingrediente": "hueso-rodilla" }, { "ingrediente": "hueso-salado" }, { "ingrediente": "hueso-jamon" }, { "ingrediente": "zanahoria" }, { "ingrediente": "puerro" }, { "ingrediente": "patata" }] },
+  {
+    "id": "caldo-pollo",
+    "nombre": "Caldo de pollo",
+    "categoria": "fondos",
+    "estado": "pendiente",
+    "ingredientes": [
+      { "ingrediente": "carcasa-pollo" },
+      { "ingrediente": "hueso-rodilla" },
+      { "ingrediente": "hueso-salado" },
+      { "ingrediente": "hueso-jamon" },
+      { "ingrediente": "zanahoria" },
+      { "ingrediente": "puerro" },
+      { "ingrediente": "patata" }
+    ]
+  },
   { "id": "clarificaciones", "nombre": "Clarificaciones", "categoria": "fondos", "estado": "pendiente" },
 
-  { "id": "alioli-ajos-asados", "nombre": "Alioli de ajos asados", "categoria": "salsas", "estado": "pendiente" },
-  { "id": "chipotle", "nombre": "Chipotle", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
-  { "id": "mayo-chipotle", "nombre": "Mayo chipotle", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+  {
+    "id": "alioli-ajos-asados",
+    "nombre": "Alioli de ajos asados",
+    "categoria": "salsas",
+    "estado": "revisar",
+    "falta": "Cantidades y tiempo de asado.",
+    "notas": "Zumo de lima o vinagre, a elegir. Del aceite de oliva, solo un chorrito.",
+    "ingredientes": [
+      { "ingrediente": "ajo", "cantidad": 1, "unidad": "cabeza" },
+      { "ingrediente": "huevos", "cantidad": 1, "unidad": "ud" },
+      { "ingrediente": "aceite-girasol" },
+      { "ingrediente": "aceite-oliva" },
+      { "ingrediente": "lima" },
+      { "ingrediente": "sal" }
+    ],
+    "pasos": [
+      "Asa la cabeza de ajos.",
+      "Pon el huevo en el fondo del vaso batidor.",
+      "Añade los ajos asados, el aceite de girasol, el chorrito de aceite de oliva, la lima o el vinagre y la sal.",
+      "Emulsiona con la batidora, como una mayonesa."
+    ]
+  },
+  {
+    "id": "mayo-chipotle",
+    "nombre": "Mayo chipotle",
+    "categoria": "salsas",
+    "etiquetas": ["picante"],
+    "estado": "revisar",
+    "falta": "Proporción (de momento, al gusto).",
+    "ingredientes": [
+      { "ingrediente": "mayonesa" },
+      { "ingrediente": "chipotle" }
+    ],
+    "pasos": [
+      "Mezcla la mayonesa con el chipotle."
+    ]
+  },
   { "id": "salsa-miel-picante", "nombre": "Salsa de miel picante", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
-  { "id": "sriracha", "nombre": "Sriracha", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
-  { "id": "sriracha-mayo", "nombre": "Sriracha mayo", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+  {
+    "id": "sriracha-mayo",
+    "nombre": "Sriracha mayo",
+    "categoria": "salsas",
+    "etiquetas": ["picante"],
+    "estado": "revisar",
+    "falta": "Proporción (de momento, al gusto).",
+    "ingredientes": [
+      { "ingrediente": "mayonesa" },
+      { "ingrediente": "sriracha" }
+    ],
+    "pasos": [
+      "Mezcla la mayonesa con la sriracha."
+    ]
+  },
 
-  { "id": "coctel-maracuya-coco", "nombre": "Cóctel de maracuyá con helado de coco", "categoria": "cocteles", "estado": "pendiente" }
+  {
+    "id": "coctel-maracuya-coco",
+    "nombre": "Cóctel de maracuyá con helado de coco",
+    "categoria": "cocteles",
+    "estado": "revisar",
+    "falta": "Cantidades.",
+    "notas": "Hielo pequeño redondo, no cubitos.",
+    "ingredientes": [
+      { "ingrediente": "zumo-maracuya" },
+      { "ingrediente": "licor-maracuya" },
+      { "ingrediente": "helado-coco" },
+      { "ingrediente": "hielo" }
+    ],
+    "pasos": [
+      "Mezcla el zumo de maracuyá, el licor de maracuyá y el helado de coco.",
+      "Sírvelo sobre el hielo pequeño."
+    ]
+  },
+  {
+    "id": "concentrado-chai",
+    "nombre": "Concentrado de chai",
+    "categoria": "cocteles",
+    "estado": "revisar",
+    "falta": "Cantidad de azúcar.",
+    "notas": "Canela: 2 ramas (5 g). 1 l de agua. Se guarda en la nevera hasta una semana.",
+    "ingredientes": [
+      { "ingrediente": "cardamomo-verde", "cantidad": 13, "unidad": "vainas" },
+      { "ingrediente": "cardamomo-negro", "cantidad": 2, "unidad": "vainas" },
+      { "ingrediente": "canela", "cantidad": 5, "unidad": "g" },
+      { "ingrediente": "clavo", "cantidad": 12, "unidad": "ud" },
+      { "ingrediente": "pimienta-negra", "cantidad": 10, "unidad": "g" },
+      { "ingrediente": "jengibre", "cantidad": 45, "unidad": "g" },
+      { "ingrediente": "nuez-moscada" },
+      { "ingrediente": "te-negro", "cantidad": 25, "unidad": "g" },
+      { "ingrediente": "azucar" }
+    ],
+    "pasos": [
+      "Tuesta en una sartén el cardamomo, la canela, los clavos y la pimienta unos 5 minutos a fuego medio, hasta que huelan mucho.",
+      "Machácalos un poco en el mortero para abrir los cardamomos.",
+      "Pon el agua a calentar con las especias, la nuez moscada, el jengibre en trozos y el azúcar.",
+      "Cuando hierva, baja el fuego, tapa y deja infusionar 10 minutos.",
+      "Retira del fuego y deja enfriar 5 minutos.",
+      "Añade el té, tapa e infusiona 5 minutos más.",
+      "Cuélalo y guárdalo en la nevera hasta una semana."
+    ]
+  }
 ]
