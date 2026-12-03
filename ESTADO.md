@@ -15,8 +15,8 @@ web_recetas/
 ├── index.html         única página: pestañas Recetas y Despensa + <dialog> del aviso de compra
 ├── css/estilos.css    todo el diseño (colores en variables al principio)
 ├── data/
-│   ├── categorias.json   10 secciones (id, nombre, emoji, orden)
-│   ├── recetas.json      61 platos: 34 "revisar" (escritos, falta tu visto bueno) y 27 "pendiente"
+│   ├── categorias.json   11 secciones (id, nombre, emoji, orden)
+│   ├── recetas.json      63 platos: 34 "revisar" (escritos, falta tu visto bueno) y 29 "pendiente"
 │   └── ingredientes.json 123 ingredientes (id, nombre, seccion, unidadCompra)
 └── js/
     ├── app.js       el director: carga los datos una vez, los reparte y cambia de pestaña
@@ -83,7 +83,8 @@ web_recetas/
   - La tortilla de prueba se cambió por la real del documento (sin cantidades todavía, así que ya no sale la calculadora en ella).
     La calculadora sale en las que tienen raciones: pasta con emperador, risotto, carrilleras, dan dan noodles y boloñesa tradicional.
   - Recetas nuevas: Boloñesa tradicional (ragú), Pasta fresca de espinacas, Lasaña de verduras y Lasaña Mumbai (nuevo subgrupo «Lasañas» en Pastas, junto a la Lasaña),
-    Crema de shiitake y portobello (Sopas y cuchara), Concentrado de chai (Cócteles) y Berenjenas chinas (Verduras, pendiente).
+    Crema de shiitake y portobello (Sopas y cuchara) y Berenjenas chinas (Verduras, pendiente).
+  - **Sección nueva «Bebidas» 🥤** (orden 11, después de Cócteles): Concentrado de chai, y Sprite con siropes y Sprite con lima (pendientes de escribir).
   - Renombradas: Boloñesa → Boloñesa rápida, Carbonara → Carbonara (a la italiana), Pesto con emperador y cítricos → Pasta con emperador y pesto de cítricos,
     Carrilleras → Carrilleras con ajo, vino y zumo de naranja, Pollo de cereales → Pollo de cereales (nuggets).
   - Quitadas «Sriracha» y «Chipotle» (el documento dice que son productos, no recetas). Siguen Sriracha mayo y Mayo chipotle.
@@ -91,20 +92,24 @@ web_recetas/
     (añadidas también a `ORDEN_SECCIONES` en `js/despensa.js`).
   - Archivos tocados: `data/recetas.json`, `data/ingredientes.json`, `js/lista.js` (etiqueta «Por revisar» y «Falta»), `js/despensa.js` y `css/estilos.css` (`.etiqueta.revisar`).
 
+- **Publicado (03/12/2026):** la web está en **https://davidcadierno.github.io/recetas/** (GitHub Pages, rama `main`, carpeta raíz).
+  Repositorio público: `github.com/DavidCadierno/recetas` (antes se llamaba `web_recetas`). El remoto `origin` ya apunta a `recetas`.
+  - En este proyecto git firma con el email privado `244822314+DavidCadierno@users.noreply.github.com` (solo aquí, no en la configuración global).
+  - Los 3 commits se volvieron a firmar con ese email y se subieron con `git push --force-with-lease`.
+  - En GitHub están activados «Keep my email addresses private» y «Block command line pushes that expose my email».
+  - **Para actualizar la web:** hacer commit y `git push`. En uno o dos minutos GitHub Pages publica la versión nueva.
+
 ## Pendiente
-1. **Commit** de los últimos cambios (recetas del documento, y si no se hizo ya: Despensa, compra, diseño, calculadora y modo cocina).
-2. **Email privado antes de publicar:** el repositorio `github.com/DavidCadierno/web_recetas` ya existe y es **privado** (2 commits subidos el 01/12).
-   Los dos commits llevan mi email personal de Hotmail. Antes de hacerlo público hay que volver a firmarlos con el email `@users.noreply.github.com`
-   de github.com/settings/emails y subirlos con `git push --force` (es seguro: el repositorio es solo mío).
-3. **Dar el visto bueno a las recetas «Por revisar»** y completar lo que dice «Falta» en cada una. Se dictan con mis palabras y se pasan al formato JSON.
+1. **Ojo con el email antiguo:** el commit viejo `d854960` (con el Hotmail) ya no está en la rama, pero GitHub aún lo enseña si alguien escribe su código exacto.
+   Para borrarlo del todo hay que pedirlo a GitHub Support (formulario «Remove data from a repository», indicando ese commit) o borrar y volver a crear el repositorio.
+2. **Dar el visto bueno a las recetas «Por revisar»** y completar lo que dice «Falta» en cada una. Se dictan con mis palabras y se pasan al formato JSON.
    Muchas se basan en Alfredo Vozmediano (avozmechef): guardar el enlace del vídeo en `fuente`. El documento no tenía ningún enlace: hay que decir cuáles son suyas.
-4. **Revisar `ingredientes.json`:** ya son 123; quitar, juntar o añadir a mi gusto. Simplificaciones hechas: «vino de Shaoxing» = vino de arroz,
+3. **Revisar `ingredientes.json`:** ya son 123; quitar, juntar o añadir a mi gusto. Simplificaciones hechas: «vino de Shaoxing» = vino de arroz,
    «nata líquida/de cocinar» = una sola nata, y «queso para gratinar» = queso rallado. Los ingredientes sin cantidad se ven sin número, y el check de compra añade 1.
-5. **Fase 2 terminada:** calculadora de raciones, modo cocina y tachar pasos ya están hechos. Probar el modo cocina en el móvil cuando esté en GitHub Pages.
-6. **Publicar:** hacer público el repositorio (tras el punto 2) y activar GitHub Pages: Settings → Pages → rama `main`, carpeta `/ (root)`.
-   La dirección será `https://davidcadierno.github.io/web_recetas/`.
-7. Más adelante: fotos en `img/`, convertir en PWA instalable.
-8. **Retoques del diseño (opcional):** probar el nuevo estilo en el móvil con Live Server y ajustar a mi gusto
+4. **Fase 2 terminada:** calculadora de raciones, modo cocina y tachar pasos ya están hechos.
+5. **Probar en el móvil** la web publicada, sobre todo el modo cocina (ahora con https ya mantiene la pantalla encendida).
+6. Más adelante: fotos en `img/`, convertir en PWA instalable.
+7. **Retoques del diseño (opcional):** probar el nuevo estilo en el móvil con Live Server y ajustar a mi gusto
    (por ejemplo, el título "Mi recetario" de la referencia o un contador total de platos junto al título necesitarían tocar index.html/lista.js).
 
 ## Formato de una receta completa

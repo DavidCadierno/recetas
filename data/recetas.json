@@ -896,10 +896,11 @@
       "Sírvelo sobre el hielo pequeño."
     ]
   },
+
   {
     "id": "concentrado-chai",
     "nombre": "Concentrado de chai",
-    "categoria": "cocteles",
+    "categoria": "bebidas",
     "estado": "revisar",
     "falta": "Cantidad de azúcar.",
     "notas": "Canela: 2 ramas (5 g). 1 l de agua. Se guarda en la nevera hasta una semana.",
@@ -923,5 +924,7 @@
       "Añade el té, tapa e infusiona 5 minutos más.",
       "Cuélalo y guárdalo en la nevera hasta una semana."
     ]
-  }
+  },
+  { "id": "sprite-siropes", "nombre": "Sprite con siropes", "categoria": "bebidas", "estado": "pendiente" },
+  { "id": "sprite-lima", "nombre": "Sprite con lima", "categoria": "bebidas", "estado": "pendiente" }
 ]

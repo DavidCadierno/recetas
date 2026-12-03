@@ -8,5 +8,6 @@
   { "id": "pescados", "nombre": "Pescados y mariscos", "emoji": "🐟", "orden": 7 },
   { "id": "fondos", "nombre": "Fondos y caldos", "emoji": "🥣", "orden": 8 },
   { "id": "salsas", "nombre": "Salsas", "emoji": "🫙", "orden": 9 },
-  { "id": "cocteles", "nombre": "Cócteles", "emoji": "🍸", "orden": 10 }
+  { "id": "cocteles", "nombre": "Cócteles", "emoji": "🍸", "orden": 10 },
+  { "id": "bebidas", "nombre": "Bebidas", "emoji": "🥤", "orden": 11 }
 ]
