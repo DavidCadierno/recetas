@@ -16,7 +16,7 @@ web_recetas/
 ├── css/estilos.css    todo el diseño (colores en variables al principio)
 ├── data/
 │   ├── categorias.json   11 secciones (id, nombre, emoji, orden)
-│   ├── recetas.json      63 platos: 34 "revisar" (escritos, falta tu visto bueno) y 29 "pendiente"
+│   ├── recetas.json      61 platos: 32 "revisar" (escritos, falta tu visto bueno) y 29 "pendiente"
 │   └── ingredientes.json 123 ingredientes (id, nombre, seccion, unidadCompra)
 └── js/
     ├── app.js       el director: carga los datos una vez, los reparte y cambia de pestaña
@@ -33,7 +33,7 @@ web_recetas/
 `app.js` también arranca `cocina.js`, que solo escucha los clics en los botones y pasos que pinta `lista.js`.
 
 ## Ya funciona
-- **Recetas:** lista por secciones con emoji y subgrupos (Puerros, Pizzas, Wok). Cada plato es un `<details name="receta">`:
+- **Recetas:** lista por secciones con emoji y subgrupos (Pizzas, Wok). Los puerros ya no son subgrupo: son 3 recetas normales de Verduras. Cada plato es un `<details name="receta">`:
   solo uno abierto a la vez, y se cierra al pinchar fuera. Los pendientes llevan la etiqueta "Pendiente".
 - **Buscador:** no distingue mayúsculas ni tildes y busca también en los ingredientes.
 - **Filtros:** un botón por sección más "Todas"; se combinan con el buscador.
@@ -82,8 +82,9 @@ web_recetas/
   - **Nuevo campo `falta`:** qué le queda a la receta (por ejemplo "Cantidades."). Se ve dentro de la receta como «Falta: …».
   - La tortilla de prueba se cambió por la real del documento (sin cantidades todavía, así que ya no sale la calculadora en ella).
     La calculadora sale en las que tienen raciones: pasta con emperador, risotto, carrilleras, dan dan noodles y boloñesa tradicional.
-  - Recetas nuevas: Boloñesa tradicional (ragú), Pasta fresca de espinacas, Lasaña de verduras y Lasaña Mumbai (nuevo subgrupo «Lasañas» en Pastas, junto a la Lasaña),
-    Crema de shiitake y portobello (Sopas y cuchara) y Berenjenas chinas (Verduras, pendiente).
+  - Recetas nuevas: Lasaña de verduras, Lasaña Mumbai (pendiente), Crema de shiitake y portobello (Sopas y cuchara) y Berenjenas chinas (Verduras, pendiente).
+  - **La Lasaña lleva dentro el ragú boloñesa** (sus pasos empiezan por «Ragú:») y, como opción, la pasta fresca de espinacas
+    (pasos «Opcional, pasta fresca:»). No son recetas sueltas. En Pastas solo hay 3 lasañas: Lasaña, Lasaña de verduras y Lasaña Mumbai, sin subgrupo.
   - **Sección nueva «Bebidas» 🥤** (orden 11, después de Cócteles): Concentrado de chai, y Sprite con siropes y Sprite con lima (pendientes de escribir).
   - Renombradas: Boloñesa → Boloñesa rápida, Carbonara → Carbonara (a la italiana), Pesto con emperador y cítricos → Pasta con emperador y pesto de cítricos,
     Carrilleras → Carrilleras con ajo, vino y zumo de naranja, Pollo de cereales → Pollo de cereales (nuggets).
