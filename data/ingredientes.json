@@ -1,0 +1,11 @@
+[
+  { "id": "berenjena", "nombre": "Berenjena", "seccion": "Verduras", "unidadCompra": "ud" },
+  { "id": "calabacin", "nombre": "Calabacín", "seccion": "Verduras", "unidadCompra": "ud" },
+  { "id": "patata", "nombre": "Patata", "seccion": "Verduras", "unidadCompra": "kg" },
+  { "id": "puerro", "nombre": "Puerro", "seccion": "Verduras", "unidadCompra": "ud" },
+  { "id": "zanahoria", "nombre": "Zanahoria", "seccion": "Verduras", "unidadCompra": "kg" },
+  { "id": "carcasa-pollo", "nombre": "Carcasas de pollo", "seccion": "Carnes", "unidadCompra": "ud" },
+  { "id": "hueso-jamon", "nombre": "Huesos de jamón", "seccion": "Carnes", "unidadCompra": "ud" },
+  { "id": "hueso-rodilla", "nombre": "Huesos de rodilla", "seccion": "Carnes", "unidadCompra": "ud" },
+  { "id": "hueso-salado", "nombre": "Huesos salados", "seccion": "Carnes", "unidadCompra": "ud" }
+]

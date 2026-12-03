@@ -1,0 +1,67 @@
+[
+  { "id": "croquetas", "nombre": "Croquetas", "categoria": "picoteo", "estado": "pendiente" },
+  { "id": "ensalada-cherries-ricotta", "nombre": "Ensalada de cherries con ricotta", "categoria": "picoteo", "estado": "pendiente" },
+  { "id": "guacamole", "nombre": "Guacamole", "categoria": "picoteo", "estado": "pendiente" },
+  { "id": "patatas-air-fryer", "nombre": "Patatas (air fryer)", "categoria": "picoteo", "etiquetas": ["air fryer"], "estado": "pendiente" },
+  { "id": "revuelto-setas", "nombre": "Revuelto de setas", "categoria": "picoteo", "estado": "pendiente" },
+  { "id": "salmorejo", "nombre": "Salmorejo", "categoria": "picoteo", "estado": "pendiente" },
+  { "id": "tortilla-patatas", "nombre": "Tortilla de patatas", "categoria": "picoteo", "estado": "pendiente" },
+
+  { "id": "crema-calabacin", "nombre": "Crema de calabacín", "categoria": "cuchara", "estado": "pendiente" },
+  { "id": "crema-calabaza", "nombre": "Crema de calabaza", "categoria": "cuchara", "estado": "pendiente" },
+  { "id": "crema-guisantes", "nombre": "Crema de guisantes", "categoria": "cuchara", "estado": "pendiente" },
+  { "id": "garbanzos-carbonara", "nombre": "Garbanzos a la carbonara", "categoria": "cuchara", "estado": "pendiente" },
+  { "id": "lentejas", "nombre": "Lentejas", "categoria": "cuchara", "estado": "pendiente" },
+  { "id": "sopa-castellana", "nombre": "Sopa castellana (sopa de ajo)", "categoria": "cuchara", "estado": "pendiente" },
+  { "id": "sopa-wonton", "nombre": "Sopa wonton", "categoria": "cuchara", "etiquetas": ["picante", "asiático"], "notas": "Mejor con picante.", "estado": "pendiente" },
+
+  { "id": "alcachofas", "nombre": "Alcachofas", "categoria": "verduras", "estado": "pendiente" },
+  { "id": "espaguetis-calabacin", "nombre": "Espaguetis de calabacín", "categoria": "verduras", "estado": "pendiente" },
+  { "id": "guisantes-cebolla", "nombre": "Guisantes con cebolla", "categoria": "verduras", "estado": "pendiente" },
+  { "id": "puerro-pure-boniato", "nombre": "Puerro con puré de boniato", "categoria": "verduras", "subcategoria": "Puerros", "estado": "pendiente" },
+  { "id": "puerro-texturas", "nombre": "Puerro en varias texturas", "categoria": "verduras", "subcategoria": "Puerros", "estado": "pendiente" },
+  { "id": "tartaleta-puerros", "nombre": "Tartaleta de puerros", "categoria": "verduras", "subcategoria": "Puerros", "estado": "pendiente" },
+  { "id": "repollo-horno", "nombre": "Repollo al horno", "categoria": "verduras", "estado": "pendiente" },
+  { "id": "setas", "nombre": "Setas", "categoria": "verduras", "estado": "pendiente" },
+
+  { "id": "pasta-bolonesa", "nombre": "Boloñesa", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "pasta-carbonara", "nombre": "Carbonara", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "lasana", "nombre": "Lasaña", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "mac-and-cheese", "nombre": "Mac and cheese", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "macarrones-vodka", "nombre": "Macarrones a la vodka", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "noquis-calabaza", "nombre": "Ñoquis de calabaza", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "pesto-emperador-citricos", "nombre": "Pesto con emperador y cítricos", "categoria": "pastas", "estado": "pendiente" },
+  { "id": "pizza-barbacoa", "nombre": "Barbacoa", "categoria": "pastas", "subcategoria": "Pizzas", "estado": "pendiente" },
+  { "id": "pizza-carbonara", "nombre": "Carbonara", "categoria": "pastas", "subcategoria": "Pizzas", "estado": "pendiente" },
+  { "id": "dan-dan-noodles", "nombre": "Dan dan noodles", "categoria": "pastas", "subcategoria": "Wok y fideos asiáticos", "etiquetas": ["asiático"], "estado": "pendiente" },
+  { "id": "fideos-cacahuete-sriracha", "nombre": "Fideos con crema de cacahuete y sriracha", "categoria": "pastas", "subcategoria": "Wok y fideos asiáticos", "etiquetas": ["asiático", "picante"], "estado": "pendiente" },
+  { "id": "pad-thai", "nombre": "Pad thai", "categoria": "pastas", "subcategoria": "Wok y fideos asiáticos", "etiquetas": ["asiático"], "estado": "pendiente" },
+
+  { "id": "arroz-cubana", "nombre": "Arroz a la cubana", "categoria": "arroces", "estado": "pendiente" },
+  { "id": "arroz-setas-secreto-alcachofas", "nombre": "Arroz con setas, secreto ibérico y alcachofas", "categoria": "arroces", "estado": "pendiente" },
+  { "id": "arroz-negro", "nombre": "Arroz negro", "categoria": "arroces", "estado": "pendiente" },
+  { "id": "curry-japones", "nombre": "Curry japonés con arroz", "categoria": "arroces", "etiquetas": ["asiático"], "descripcion": "Salsa de curry con cebolla caramelizada, manzana y leche de coco.", "estado": "pendiente" },
+  { "id": "risotto-setas", "nombre": "Risotto de setas", "categoria": "arroces", "estado": "pendiente" },
+
+  { "id": "carrilleras", "nombre": "Carrilleras", "categoria": "carnes", "estado": "pendiente" },
+  { "id": "contramuslo", "nombre": "Contramuslo", "categoria": "carnes", "estado": "pendiente" },
+  { "id": "costillar-bbq", "nombre": "Costillar BBQ", "categoria": "carnes", "etiquetas": ["baja temperatura"], "estado": "pendiente" },
+  { "id": "gyozas-cerdo", "nombre": "Gyozas de cerdo", "categoria": "carnes", "etiquetas": ["asiático"], "estado": "pendiente" },
+  { "id": "pollo-asado", "nombre": "Pollo asado", "categoria": "carnes", "estado": "pendiente" },
+  { "id": "pollo-cereales", "nombre": "Pollo de cereales", "categoria": "carnes", "estado": "pendiente" },
+
+  { "id": "gambas-ajillo", "nombre": "Gambas al ajillo", "categoria": "pescados", "estado": "pendiente" },
+  { "id": "salmon", "nombre": "Salmón", "categoria": "pescados", "estado": "pendiente" },
+
+  { "id": "caldo-pollo", "nombre": "Caldo de pollo", "categoria": "fondos", "estado": "pendiente", "ingredientes": [{ "ingrediente": "carcasa-pollo" }, { "ingrediente": "hueso-rodilla" }, { "ingrediente": "hueso-salado" }, { "ingrediente": "hueso-jamon" }, { "ingrediente": "zanahoria" }, { "ingrediente": "puerro" }, { "ingrediente": "patata" }] },
+  { "id": "clarificaciones", "nombre": "Clarificaciones", "categoria": "fondos", "estado": "pendiente" },
+
+  { "id": "alioli-ajos-asados", "nombre": "Alioli de ajos asados", "categoria": "salsas", "estado": "pendiente" },
+  { "id": "chipotle", "nombre": "Chipotle", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+  { "id": "mayo-chipotle", "nombre": "Mayo chipotle", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+  { "id": "salsa-miel-picante", "nombre": "Salsa de miel picante", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+  { "id": "sriracha", "nombre": "Sriracha", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+  { "id": "sriracha-mayo", "nombre": "Sriracha mayo", "categoria": "salsas", "etiquetas": ["picante"], "estado": "pendiente" },
+
+  { "id": "coctel-maracuya-coco", "nombre": "Cóctel de maracuyá con helado de coco", "categoria": "cocteles", "estado": "pendiente" }
+]

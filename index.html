@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <!-- Codificación: permite tildes, eñes y emojis -->
+  <meta charset="utf-8">
+  <!-- Hace que la página se vea bien en el móvil -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recetario familiar</title>
+</head>
+<body>
+  <header>
+    <h1>Recetario familiar</h1>
+
+    <!-- Menú de pestañas. app.js escuchará los clics en estos botones.
+         data-pestana dice qué sección muestra cada botón. -->
+    <nav>
+      <button type="button" data-pestana="pestana-recetas">Recetas</button>
+      <button type="button" data-pestana="pestana-despensa">Despensa</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Pestaña Recetas: visible al empezar. Los huecos están vacíos;
+         lista.js los rellenará más adelante. -->
+    <section id="pestana-recetas">
+      <label for="buscador">Buscar receta</label>
+      <input type="search" id="buscador" placeholder="Ej.: tortilla">
+
+      <!-- Aquí irán los botones de filtro (uno por sección + "Todas") -->
+      <div id="filtros"></div>
+
+      <!-- Aquí irá la lista de recetas agrupada por secciones -->
+      <div id="lista-recetas"></div>
+    </section>
+
+    <!-- Pestaña Despensa: oculta con "hidden" hasta que se pulse su botón -->
+    <section id="pestana-despensa" hidden>
+      <p>Próximamente.</p>
+    </section>
+  </main>
+
+  <!-- El único script que carga la página. type="module" permite usar
+       import/export para que app.js pueda traer código de otros archivos. -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

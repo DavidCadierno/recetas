@@ -1,0 +1,12 @@
+[
+  { "id": "picoteo", "nombre": "Guarniciones, entrantes y picoteo", "emoji": "🥔", "orden": 1 },
+  { "id": "cuchara", "nombre": "Sopas y cuchara", "emoji": "🍲", "orden": 2 },
+  { "id": "verduras", "nombre": "Verduras", "emoji": "🥦", "orden": 3 },
+  { "id": "pastas", "nombre": "Pastas y pizzas", "emoji": "🍝", "orden": 4 },
+  { "id": "arroces", "nombre": "Arroces", "emoji": "🍚", "orden": 5 },
+  { "id": "carnes", "nombre": "Carnes y aves", "emoji": "🍗", "orden": 6 },
+  { "id": "pescados", "nombre": "Pescados y mariscos", "emoji": "🐟", "orden": 7 },
+  { "id": "fondos", "nombre": "Fondos y caldos", "emoji": "🥣", "orden": 8 },
+  { "id": "salsas", "nombre": "Salsas", "emoji": "🫙", "orden": 9 },
+  { "id": "cocteles", "nombre": "Cócteles", "emoji": "🍸", "orden": 10 }
+]
